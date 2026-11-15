@@ -54,7 +54,7 @@
         "id_pacchetto": "aah.mozart.usagedirectplus",
         "riassunto": "Screen time history with per-session detail and database export",
         "categorie": [
-            "System",
+            "Digital Wellbeing",
             "Time Tracker"
         ],
         "licenza": "GPL-3.0-or-later",
@@ -139,7 +139,7 @@
     {
         "nome": "Pocket Sense",
         "id_pacchetto": "ace.software.pocketsense",
-        "riassunto": "Private, offline money tracker in English and Arabic, in JOD and 68 currencies",
+        "riassunto": "Private, offline money tracker in English and Arabic, in 69 currencies",
         "categorie": [
             "Finance Manager"
         ],
@@ -506,6 +506,18 @@
         "licenza": "GPL-3.0-only",
         "icona": "https://f-droid.org/repo//app.brix/en-US/icon_ygwmXIpLeXj7KL8koDBK17yjRW_QpCY6YcW0jI2t2-Y=.png",
         "url_codice_sorgente": "https://github.com/0rb1ta/Brix",
+        "ultimo_aggiornamento": null
+    },
+    {
+        "nome": "Buddy",
+        "id_pacchetto": "app.buddy.assistant",
+        "riassunto": "Claude Code, Codex, OpenCode, Antigravity or Grok in a chat bubble on your phone",
+        "categorie": [
+            "System"
+        ],
+        "licenza": "Apache-2.0",
+        "icona": "https://f-droid.org/repo//app.buddy.assistant/en-US/icon_49Kaac9zdvtrjJRLTiHn-APeFvRinMrVDLdBHh3pqto=.png",
+        "url_codice_sorgente": "https://github.com/ghorbelhamdi/buddy-android",
         "ultimo_aggiornamento": null
     },
     {
@@ -1303,6 +1315,7 @@
         "id_pacchetto": "app.plugbrain.android",
         "riassunto": "PlugBrain blocks apps and uses math challenges to reduce screen time.",
         "categorie": [
+            "Digital Wellbeing",
             "Science & Education"
         ],
         "licenza": "GPL-3.0-only",
@@ -5634,8 +5647,7 @@
         "id_pacchetto": "com.andebugulin.nfcguard",
         "riassunto": "Block distracting apps with NFC tags. Focus, screen time, digital wellbeing.",
         "categorie": [
-            "Habit Tracker",
-            "System"
+            "Digital Wellbeing"
         ],
         "licenza": "MIT",
         "icona": "https://f-droid.org/repo//com.andebugulin.nfcguard/en-US/icon_7lelBGoCbgXSuTkLaLGA__lFeq8lPBgxQOVbgnG3Djk=.png",
@@ -7216,6 +7228,7 @@
         "id_pacchetto": "com.atharok.screentime",
         "riassunto": "Easily track the time you spend on your device and apps.",
         "categorie": [
+            "Digital Wellbeing",
             "System",
             "Time Tracker"
         ],
@@ -8250,7 +8263,7 @@
     {
         "nome": "Mesh+ for Meshtastic",
         "id_pacchetto": "com.borodutch.meshplus",
-        "riassunto": "Chat over Meshtastic radios with no internet or cell service. Simple, private.",
+        "riassunto": "Chat over Meshtastic radios off-grid, and get your phone's texts over the mesh.",
         "categorie": [
             "Connectivity",
             "Messaging"
@@ -9091,7 +9104,7 @@
     {
         "nome": "Liseur",
         "id_pacchetto": "com.chmouel.liseur",
-        "riassunto": "EPUBs: AI, read-aloud, translation, character guides and automatic mind maps.",
+        "riassunto": "A modern, open-source EPUB reader with powerful reading features.",
         "categorie": [
             "Cloud Storage & File Sync",
             "Ebook Reader",
@@ -10306,6 +10319,7 @@
         "id_pacchetto": "com.defang.launcher",
         "riassunto": "Launcher that puts speed bumps between you and the apps engineered against you",
         "categorie": [
+            "Digital Wellbeing",
             "Launcher"
         ],
         "licenza": "GPL-3.0-only",
@@ -10790,7 +10804,7 @@
             "Multimedia"
         ],
         "licenza": "MIT",
-        "icona": "https://f-droid.org/repo//com.dnfapps.arrmatey/en-US/icon_lvmRC2UUu_A0va1oPPUSRzHiighHLP_ex2Q7Pk-LiYM=.png",
+        "icona": "https://f-droid.org/repo//com.dnfapps.arrmatey/en-US/icon_ciq_S3zznyzonVJF9370b7p_E1yfiKlIFayr47vX9pY=.png",
         "url_codice_sorgente": "https://github.com/owenlejeune/ArrMatey",
         "ultimo_aggiornamento": null
     },
@@ -11244,7 +11258,7 @@
         "id_pacchetto": "com.dtsykunov.pause",
         "riassunto": "A short, timed pause before chosen apps open, so opening is deliberate.",
         "categorie": [
-            "System",
+            "Digital Wellbeing",
             "Time Tracker"
         ],
         "licenza": "MIT",
@@ -12885,7 +12899,7 @@
         "id_pacchetto": "com.flx_apps.digitaldetox",
         "riassunto": "Grayscale, doomscrolling breaker, app blocker: a boring phone by default",
         "categorie": [
-            "Sports & Health"
+            "Digital Wellbeing"
         ],
         "licenza": "GPL-3.0-only",
         "icona": "https://f-droid.org/repo//com.flx_apps.digitaldetox/en-US/icon_S8ikZ3nfgGaueRyPjw39qFGCVRLnr9nsrICc27yxFgc=.png",
@@ -12960,6 +12974,7 @@
         "id_pacchetto": "com.focus.launcher",
         "riassunto": "A text-only, black and white launcher with app timers and a weekly review",
         "categorie": [
+            "Digital Wellbeing",
             "Launcher"
         ],
         "licenza": "GPL-3.0-or-later",
@@ -13667,6 +13682,7 @@
         "id_pacchetto": "com.geecee.escapelauncher",
         "riassunto": "Minimalist home screen with features to help reduce phone distraction",
         "categorie": [
+            "Digital Wellbeing",
             "Launcher",
             "System"
         ],
@@ -13723,7 +13739,7 @@
             "Wallet"
         ],
         "licenza": "GPL-3.0-only",
-        "icona": "https://f-droid.org/repo//icons/com.gemwallet.android.888.png",
+        "icona": "https://f-droid.org/repo//icons/com.gemwallet.android.904.png",
         "url_codice_sorgente": "https://github.com/gemwalletcom/wallet",
         "ultimo_aggiornamento": null
     },
@@ -15099,7 +15115,7 @@
             "Graphics",
             "Internet"
         ],
-        "licenza": "GPL-3.0-or-later",
+        "licenza": "AGPL-3.0-or-later",
         "icona": "https://f-droid.org/repo//com.github.vauvenal5.yaga/en-US/icon_UuV_CBp_lUfFyBfOQm25pFpCimQ8FKJ9l-X5MBoXTfE=.png",
         "url_codice_sorgente": "https://github.com/vauvenal5/yaga",
         "ultimo_aggiornamento": null
@@ -15828,6 +15844,7 @@
         "id_pacchetto": "com.guruswarupa.launchh",
         "riassunto": "A clean, efficient, and minimalist Android launcher.",
         "categorie": [
+            "Digital Wellbeing",
             "Launcher",
             "System"
         ],
@@ -16215,7 +16232,7 @@
             "Security"
         ],
         "licenza": "ISC",
-        "icona": "https://f-droid.org/repo//icons/com.heronikostudios.metajammer.11.png",
+        "icona": "https://f-droid.org/repo//com.heronikostudios.metajammer/en-US/icon_YLBKJvxG5z6kzlfyWt4vzi0ejOCHiM8_xzmbddHACLQ=.png",
         "url_codice_sorgente": "https://github.com/GabryDX/MetaJammer",
         "ultimo_aggiornamento": null
     },
@@ -16270,7 +16287,7 @@
     {
         "nome": "Litube",
         "id_pacchetto": "com.hhst.litube",
-        "riassunto": "An Android video client with native playback and built-in downloads",
+        "riassunto": "An unofficial, open-source YouTube client for Android.",
         "categorie": [
             "Internet",
             "Multimedia",
@@ -16794,7 +16811,7 @@
     {
         "nome": "Linux Command Library",
         "id_pacchetto": "com.inspiredandroid.linuxcommandbibliotheca",
-        "riassunto": "9257 manual pages, 30 basic categories and a bunch of general terminal tips.",
+        "riassunto": "9408 manual pages, 30 basic categories and a bunch of general terminal tips.",
         "categorie": [
             "Reading",
             "Science & Education"
@@ -16826,18 +16843,6 @@
         "licenza": "AAL",
         "icona": "https://f-droid.org/repo//com.invoiceninja.admin/en-US/icon_75I2vqIFz01uzNxUI2IoC9aBa6xDTyZHu7CXS8YfzGo=.png",
         "url_codice_sorgente": "https://github.com/invoiceninja/flutter",
-        "ultimo_aggiornamento": null
-    },
-    {
-        "nome": "Invoice Ninja",
-        "id_pacchetto": "com.invoiceninja.app",
-        "riassunto": "Invoice your clients, accept payments, track expenses & time billable-tasks",
-        "categorie": [
-            "Finance Manager"
-        ],
-        "licenza": "AAL",
-        "icona": "https://f-droid.org/repo//com.invoiceninja.app/en-US/icon_LPWoIZbJmUcAygqj36LQc7VrQWpwL4230flO2a4m9Ug=.png",
-        "url_codice_sorgente": "https://github.com/invoiceninja/admin-portal",
         "ultimo_aggiornamento": null
     },
     {
@@ -19524,7 +19529,7 @@
             "Sports & Health"
         ],
         "licenza": "MIT",
-        "icona": "https://f-droid.org/repo//icons/com.luminaapps.cairn.103.png",
+        "icona": "https://f-droid.org/repo//icons/com.luminaapps.cairn.113.png",
         "url_codice_sorgente": "https://github.com/LuminaAppsDev/cairn",
         "ultimo_aggiornamento": null
     },
@@ -20032,7 +20037,7 @@
             "Graphics"
         ],
         "licenza": "GPL-3.0-or-later",
-        "icona": "https://f-droid.org/repo//icons/com.materializr.app.54.png",
+        "icona": "https://f-droid.org/repo//icons/com.materializr.app.55.png",
         "url_codice_sorgente": "https://github.com/materializr-cad/materializr",
         "ultimo_aggiornamento": null
     },
@@ -20911,14 +20916,14 @@
         "ultimo_aggiornamento": null
     },
     {
-        "nome": "monostr",
+        "nome": "Monostr",
         "id_pacchetto": "com.monostr.app",
-        "riassunto": "Nostr client with Monero tips. No Lightning, no custodian, no wallet inside.",
+        "riassunto": "Nostr with Monero tips. No Lightning, no custodian, no wallet inside.",
         "categorie": [
             "Social Network"
         ],
         "licenza": "AGPL-3.0-or-later",
-        "icona": "https://f-droid.org/repo//com.monostr.app/en-US/icon_RHZumCvuJWVqb9AQXww0LFhpz24zDtVGHrOtjkZe6YA=.png",
+        "icona": "https://f-droid.org/repo//com.monostr.app/en-US/icon_Dr0_LQAulnmo9mE_PoY7zlb-UPTfZPJZyUgt6AfmZjQ=.png",
         "url_codice_sorgente": "https://github.com/schmidt1024/monostr",
         "ultimo_aggiornamento": null
     },
@@ -21416,6 +21421,7 @@
         "id_pacchetto": "com.ndev.moodyroutine",
         "riassunto": "Samsung One UI-style Modes and Routines automation engine for Android.",
         "categorie": [
+            "Digital Wellbeing",
             "System"
         ],
         "licenza": "GPL-3.0-or-later",
@@ -21946,7 +21952,7 @@
         "id_pacchetto": "com.nitulshah.nudge",
         "riassunto": "Stop doomscrolling: live scroll counter, wellness score and gentle nudges",
         "categorie": [
-            "Sports & Health"
+            "Digital Wellbeing"
         ],
         "licenza": "Apache-2.0",
         "icona": "https://f-droid.org/repo//com.nitulshah.nudge/en-US/icon_Ma84U4Sy9v6TsTq42ehbldQ8p4gmp6QyjgI6V_0Yl5o=.png",
@@ -23464,6 +23470,18 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "21Life",
+        "id_pacchetto": "com.phyrexianarena.app",
+        "riassunto": "Commander life counter, playgroup stats, deck history, and live match tools",
+        "categorie": [
+            "Card Game"
+        ],
+        "licenza": "MIT",
+        "icona": "https://f-droid.org/repo//icons/com.phyrexianarena.app.90200.png",
+        "url_codice_sorgente": "https://github.com/marco201091-glitch/21life",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "Unit Converter Ultimate",
         "id_pacchetto": "com.physphil.android.unitconverterultimate",
         "riassunto": "Converti unità facilmente",
@@ -23782,12 +23800,12 @@
     {
         "nome": "TV Remote",
         "id_pacchetto": "com.porter.tvremote",
-        "riassunto": "Web remote control for Android TV — no cloud, no account, LAN only",
+        "riassunto": "Install on your Android TV, then use any phone's browser as the remote",
         "categorie": [
             "Remote Controller"
         ],
         "licenza": "MIT",
-        "icona": "https://f-droid.org/repo//icons/com.porter.tvremote.7.png",
+        "icona": "https://f-droid.org/repo//icons/com.porter.tvremote.8.png",
         "url_codice_sorgente": "https://github.com/Legvan/tv-remote",
         "ultimo_aggiornamento": null
     },
@@ -23873,7 +23891,7 @@
             "Podcast"
         ],
         "licenza": "GPL-3.0-only",
-        "icona": "https://f-droid.org/repo//icons/com.prangesoftwaresolutions.audioanchor.33.png",
+        "icona": "https://f-droid.org/repo//icons/com.prangesoftwaresolutions.audioanchor.35.png",
         "url_codice_sorgente": "https://github.com/flackbash/AudioAnchor",
         "ultimo_aggiornamento": null
     },
@@ -23994,6 +24012,7 @@
         "id_pacchetto": "com.procrastilearn.app",
         "riassunto": "Block distracting apps until you review a spaced-repetition flashcard",
         "categorie": [
+            "Digital Wellbeing",
             "Science & Education"
         ],
         "licenza": "Apache-2.0",
@@ -24699,7 +24718,7 @@
         "id_pacchetto": "com.resolvecommunity.awaydoomscrollin",
         "riassunto": "Break the scrolling loop on Instagram, TikTok and YouTube",
         "categorie": [
-            "System"
+            "Digital Wellbeing"
         ],
         "licenza": "GPL-3.0-only",
         "icona": "https://f-droid.org/repo//com.resolvecommunity.awaydoomscrollin/en-US/icon_JTeTJUEkzMPkRW21oRKxqffc1lDw0JGh329rLlZjkpg=.png",
@@ -25554,6 +25573,7 @@
         "id_pacchetto": "com.sarangem.zenwell",
         "riassunto": "Block distracting apps and reduce screen time",
         "categorie": [
+            "Digital Wellbeing",
             "System"
         ],
         "licenza": "GPL-3.0-or-later",
@@ -25685,7 +25705,7 @@
     {
         "nome": "SearchLauncher",
         "id_pacchetto": "com.searchlauncher.app",
-        "riassunto": "Search apps, contacts and the web, and open results in an ad-free browser",
+        "riassunto": "Keyboard-first launcher. Search apps, contacts and the web, browse without ads",
         "categorie": [
             "Launcher",
             "System"
@@ -26809,6 +26829,21 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "Skywire",
+        "id_pacchetto": "com.skycoin.skywire",
+        "riassunto": "Run a Skywire node on your phone: private chat, VPN, SOCKS proxy and a wallet",
+        "categorie": [
+            "Connectivity",
+            "Messaging",
+            "VPN & Proxy",
+            "Wallet"
+        ],
+        "licenza": "AGPL-3.0-only",
+        "icona": "https://f-droid.org/repo//com.skycoin.skywire/en-US/icon_ABXywpQK66R6UR3cSY_-ayn5PaMcbXhRNrSWFg57KEg=.png",
+        "url_codice_sorgente": "https://github.com/skycoin/skywire",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "PodAura",
         "id_pacchetto": "com.skyd.anivu",
         "riassunto": "All-in-one Android podcast app for RSS, media dl & play",
@@ -27019,6 +27054,7 @@
         "id_pacchetto": "com.soberdigital.screentimetracker",
         "riassunto": "Track your daily screen time and regain control of your attention.",
         "categorie": [
+            "Digital Wellbeing",
             "System",
             "Time Tracker"
         ],
@@ -28373,7 +28409,7 @@
         "ultimo_aggiornamento": null
     },
     {
-        "nome": "Min Time",
+        "nome": "Min Time - simple talk timer",
         "id_pacchetto": "com.thomaskuenneth.mintime",
         "riassunto": "A minimalistic talk timer to help structure your talks and presentations.",
         "categorie": [
@@ -29915,9 +29951,9 @@
         "ultimo_aggiornamento": null
     },
     {
-        "nome": "LCTerm (Lucky Cat Terminal)",
+        "nome": "Lucky Cat Terminal (LCTerm)",
         "id_pacchetto": "com.vermont.possin",
-        "riassunto": "Bitcoin and Crypto point of sale payment system for merchants",
+        "riassunto": "Lucky Cat Terminal (LCTerm), an open-source crypto POS for merchants",
         "categorie": [
             "Market & Price",
             "Wallet"
@@ -31757,8 +31793,7 @@
         "id_pacchetto": "cz.kutner.why",
         "riassunto": "Asks why you unlock your phone. See your habits. No internet. No tracking.",
         "categorie": [
-            "Habit Tracker",
-            "Mental Health"
+            "Digital Wellbeing"
         ],
         "licenza": "GPL-3.0-only",
         "icona": "https://f-droid.org/repo//cz.kutner.why/en-US/icon_I38LqhZ3G7hmIT9a1iKXp6WpL18brLvNaktF0KSRX0M=.png",
@@ -33988,6 +34023,7 @@
         "id_pacchetto": "de.markusfisch.android.screentime",
         "riassunto": "Display your screen time in a permanent notification",
         "categorie": [
+            "Digital Wellbeing",
             "Time Tracker"
         ],
         "licenza": "Unlicense",
@@ -35703,7 +35739,7 @@
             "Sports & Health"
         ],
         "licenza": "GPL-3.0-or-later",
-        "icona": "https://f-droid.org/repo//icons/de.uwrplan.app.107053.png",
+        "icona": "https://f-droid.org/repo//icons/de.uwrplan.app.107063.png",
         "url_codice_sorgente": "https://git.pabr.de/uwr/uwr_plan_app",
         "ultimo_aggiornamento": null
     },
@@ -36047,6 +36083,18 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "Nudge",
+        "id_pacchetto": "dev.astraedus.nudge",
+        "riassunto": "Privacy-first app blocker with breathing exercises and delay-to-open",
+        "categorie": [
+            "Digital Wellbeing"
+        ],
+        "licenza": "GPL-3.0-only",
+        "icona": "https://f-droid.org/repo//dev.astraedus.nudge/en-US/icon_9JU5utIZQnLmGAbQZjp_-mclkZZHz7vK1kONYEIvVrw=.png",
+        "url_codice_sorgente": "https://github.com/astraedus/nudge",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "Lentil Translate",
         "id_pacchetto": "dev.atajan.lingva_android",
         "riassunto": "Privacy focused open source translator.",
@@ -36185,6 +36233,7 @@
         "id_pacchetto": "dev.cena.whyiamhere",
         "riassunto": "Set a goal before opening distracting apps",
         "categorie": [
+            "Digital Wellbeing",
             "Habit Tracker",
             "Timer"
         ],
@@ -40446,6 +40495,7 @@
         "id_pacchetto": "godau.fynn.usagedirect",
         "riassunto": "Display screen time statistics",
         "categorie": [
+            "Digital Wellbeing",
             "System",
             "Time Tracker"
         ],
@@ -41865,6 +41915,7 @@
         "id_pacchetto": "io.github.alunoadsnoite.focusfeed",
         "riassunto": "Offline Pomodoro with app blocking and earned social breaks",
         "categorie": [
+            "Digital Wellbeing",
             "Time Tracker",
             "Timer"
         ],
@@ -42190,6 +42241,18 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "Contour",
+        "id_pacchetto": "io.github.chronosauros.contour",
+        "riassunto": "Parametric EQ for CrinEar, FiiO, SnowSky, TRN, Moondrop and Kiwi Ears DACs",
+        "categorie": [
+            "Multimedia"
+        ],
+        "licenza": "Apache-2.0",
+        "icona": "https://f-droid.org/repo//io.github.chronosauros.contour/en-US/icon_n9PBGnwAr26GnpW9tYQ90EUaHaxk-nsjFTx99HgMP7U=.png",
+        "url_codice_sorgente": "https://github.com/Chronosauros/contour",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "Gruzzolo",
         "id_pacchetto": "io.github.cinocinorob.gruzzolo",
         "riassunto": "Gamified savings: a regular goal, medals and spending read from statements",
@@ -42396,6 +42459,7 @@
         "id_pacchetto": "io.github.dhiraj_j_s.minimalsf",
         "riassunto": "Minimal launcher built for speed: type one letter, your app is already open.",
         "categorie": [
+            "Digital Wellbeing",
             "Launcher"
         ],
         "licenza": "MIT",
@@ -42897,6 +42961,18 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "DPIMech",
+        "id_pacchetto": "io.github.halilkhrmn.dpimech",
+        "riassunto": "Open sites your provider blocks with DPI – only for the apps you choose, no root",
+        "categorie": [
+            "VPN & Proxy"
+        ],
+        "licenza": "GPL-3.0-or-later",
+        "icona": "https://f-droid.org/repo//io.github.halilkhrmn.dpimech/en-US/icon_HKXqNKLRTaRpDfKqLomgsVEHC8kTiYE697Vb48r9bgE=.png",
+        "url_codice_sorgente": "https://github.com/halilkhrmn/dpimech-android",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "Prediktor",
         "id_pacchetto": "io.github.hamdav.predikt",
         "riassunto": "Prediktor is a simple app for your everyday prediction needs.",
@@ -42945,9 +43021,9 @@
         "ultimo_aggiornamento": null
     },
     {
-        "nome": "Restoid",
+        "nome": "Restoid - Backup Tool",
         "id_pacchetto": "io.github.hddq.restoid",
-        "riassunto": "Strumento di backup per app Android basato su root, potenziato da restic",
+        "riassunto": "Backup sicuro e deduplicato per app e file basato sul motore di restic.",
         "categorie": [
             "System"
         ],
@@ -45379,7 +45455,7 @@
             "Ambient Sound"
         ],
         "licenza": "MIT",
-        "icona": "https://f-droid.org/repo//icons/io.gitlab.the_phoenix_project0.whisper_noise.33.png",
+        "icona": "https://f-droid.org/repo//icons/io.gitlab.the_phoenix_project0.whisper_noise.43.png",
         "url_codice_sorgente": "https://gitlab.com/the-phoenix-project0/whisper-noise",
         "ultimo_aggiornamento": null
     },
@@ -48096,7 +48172,7 @@
             "Location Tracker & Sharer"
         ],
         "licenza": "MIT",
-        "icona": "https://f-droid.org/repo//icons/net.af0.where.1523.png",
+        "icona": "https://f-droid.org/repo//icons/net.af0.where.1524.png",
         "url_codice_sorgente": "https://github.com/danmarg/where",
         "ultimo_aggiornamento": null
     },
@@ -48885,7 +48961,7 @@
             "VPN & Proxy"
         ],
         "licenza": "MIT",
-        "icona": "https://f-droid.org/repo//net.megaproxy487/en-US/icon_SQO9PHFpxsAqgjygoyawIC-Mt1RMU1GMxRouAGzoEA4=.png",
+        "icona": "https://f-droid.org/repo//net.megaproxy487/en-US/icon_zs0zt3GM_05lCwqGpiq5Ea6HVLnQdRzvJgFuKeiffac=.png",
         "url_codice_sorgente": "https://github.com/andre487/AndroidMegaProxy",
         "ultimo_aggiornamento": null
     },
@@ -50057,6 +50133,7 @@
         "id_pacchetto": "neth.iecal.curbox",
         "riassunto": "App blocker and screen time tracker. Block apps, websites, reels and shorts.",
         "categorie": [
+            "Digital Wellbeing",
             "System",
             "Time Tracker"
         ],
@@ -51772,6 +51849,19 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "c3lingo audio",
+        "id_pacchetto": "org.c3lingo.audio",
+        "riassunto": "Listen to live interpretation and hall audio at Chaos events",
+        "categorie": [
+            "Multimedia",
+            "Online Media Player"
+        ],
+        "licenza": "MIT",
+        "icona": "https://f-droid.org/repo//org.c3lingo.audio/en-US/icon_Mws1ieCGiAzPophFypCqOKOARvBV5dFqTZv6aV7Fdhk=.png",
+        "url_codice_sorgente": "https://github.com/stblassitude/c3lingo-audio",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "c-beam",
         "id_pacchetto": "org.c_base.c_beam",
         "riassunto": "Android interface to the c-base onboard computer c-beam",
@@ -52817,7 +52907,7 @@
     {
         "nome": "Ciyue",
         "id_pacchetto": "org.eu.mumulhl.ciyue",
-        "riassunto": "A simple mdict dictionary",
+        "riassunto": "A dictionary supporting MDX and StarDict",
         "categorie": [
             "Reading",
             "Translation & Dictionary"
@@ -54011,7 +54101,7 @@
             "Science & Education"
         ],
         "licenza": "GPL-3.0-only",
-        "icona": "https://f-droid.org/repo//icons/org.hwyl.sexytopo.101.png",
+        "icona": "https://f-droid.org/repo//icons/org.hwyl.sexytopo.102.png",
         "url_codice_sorgente": "https://github.com/richsmith/sexytopo",
         "ultimo_aggiornamento": null
     },
@@ -54138,6 +54228,7 @@
         "id_pacchetto": "org.jarsi.devicewatch",
         "riassunto": "System monitor widget with per-app usage insights and a charging screensaver",
         "categorie": [
+            "Digital Wellbeing",
             "System"
         ],
         "licenza": "GPL-3.0-or-later",
@@ -54913,7 +55004,7 @@
             "Sports & Health"
         ],
         "licenza": "GPL-3.0-or-later",
-        "icona": "https://f-droid.org/repo//icons/org.maegley.megrim.133.png",
+        "icona": "https://f-droid.org/repo//icons/org.maegley.megrim.143.png",
         "url_codice_sorgente": "https://github.com/smaegley/megrim",
         "ultimo_aggiornamento": null
     },
@@ -55624,6 +55715,19 @@
         "licenza": "MIT",
         "icona": "https://f-droid.org/repo//org.opendataensemble.formulus/en-US/icon_KRsuX93Yg6j6aQ1kypOv1xOWjHuQguQB1SeLLxydZIM=.png",
         "url_codice_sorgente": "https://github.com/OpenDataEnsemble/ode",
+        "ultimo_aggiornamento": null
+    },
+    {
+        "nome": "Open Grind",
+        "id_pacchetto": "org.opengrind",
+        "riassunto": "Unofficial Grindr client. Free, libre, privacy-centered and community-driven",
+        "categorie": [
+            "Internet",
+            "Social Network"
+        ],
+        "licenza": "MIT",
+        "icona": "https://f-droid.org/repo//org.opengrind/en-US/icon_Y1QXPBt-X79ew5sg6ziHKnp79cx-aXaxmE94aVFbATQ=.png",
+        "url_codice_sorgente": "https://git.opengrind.org/open-grind/open-grind",
         "ultimo_aggiornamento": null
     },
     {
@@ -58731,6 +58835,18 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "Position - Private Location Sharing",
+        "id_pacchetto": "org.y20k.position",
+        "riassunto": "Ask a trusted contact for their location; their phone answers by encrypted SMS",
+        "categorie": [
+            "Location Tracker & Sharer"
+        ],
+        "licenza": "MIT",
+        "icona": "https://f-droid.org/repo//org.y20k.position/en-US/icon_StoRn8EK-mzI8KlPiAGzvNp2vFowPF4NxoA5Z9PVudo=.png",
+        "url_codice_sorgente": "https://codeberg.org/y20k/position",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "Stay Put - Unplug Alert",
         "id_pacchetto": "org.y20k.stayput",
         "riassunto": "Stay Put helps prevent theft of your device while charging in public spaces.",
@@ -60508,6 +60624,19 @@
         "licenza": "MPL-2.0",
         "icona": "https://f-droid.org/repo//sh.fhs.ksre/en-US/icon_9lz9lmbGFBvVD8zrAr5ppDSiHa0BY_1M4Nq0waQmrLk=.png",
         "url_codice_sorgente": "https://codeberg.org/fhs/katawa-shoujo-re-engineered",
+        "ultimo_aggiornamento": null
+    },
+    {
+        "nome": "Fieldsmith",
+        "id_pacchetto": "sh.fieldsmith.app",
+        "riassunto": "Parametric CAD, 3D FEA & RF VNA solver with Haven MCP & remote compute",
+        "categorie": [
+            "Graphics",
+            "Science & Education"
+        ],
+        "licenza": "AGPL-3.0-or-later",
+        "icona": "https://f-droid.org/repo//sh.fieldsmith.app/en-US/icon_fNvgTr-TdJQY3bEKSzcLyDt1hcN1tA57_CU58vsHzu0=.png",
+        "url_codice_sorgente": "https://github.com/GlassOnTin/fieldsmith",
         "ultimo_aggiornamento": null
     },
     {
