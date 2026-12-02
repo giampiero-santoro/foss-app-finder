@@ -953,6 +953,18 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "Yo - Just Yo",
+        "id_pacchetto": "app.justyo.android.floss",
+        "riassunto": "The simplest app in the world.",
+        "categorie": [
+            "Messaging"
+        ],
+        "licenza": "MIT",
+        "icona": "https://f-droid.org/repo//app.justyo.android.floss/en-US/icon_VWu3B_80xFE2bybo6vjWeghj6SW-RY-GE9U7MuupuAc=.png",
+        "url_codice_sorgente": "https://github.com/YoAgain/yo",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "Keyholm",
         "id_pacchetto": "app.keyholm",
         "riassunto": "Single-device passkeys on secure hardware",
@@ -4000,6 +4012,18 @@
         "licenza": "AGPL-3.0-only",
         "icona": "https://f-droid.org/repo//ch.threema.app.libre/de/icon_2OHRZu3TozdYMkID6u_HOtSfy1Q_6mJSPwQCjxb6-5Y=.png",
         "url_codice_sorgente": "https://github.com/threema-ch/threema-android",
+        "ultimo_aggiornamento": null
+    },
+    {
+        "nome": "Tichu Counter",
+        "id_pacchetto": "ch.tichu.counter",
+        "riassunto": "Tichu scorekeeper for your group: quick play, undo, Tichu tracking.",
+        "categorie": [
+            "Card Game"
+        ],
+        "licenza": "AGPL-3.0-or-later",
+        "icona": "https://f-droid.org/repo//ch.tichu.counter/en-US/icon_YDClI03Yj4TPj5zV6U2jl2d_I-KFg_evlesHRENuGwk=.png",
+        "url_codice_sorgente": "https://github.com/chuderluri/TichuCounter",
         "ultimo_aggiornamento": null
     },
     {
@@ -11452,7 +11476,7 @@
             "Sports & Health"
         ],
         "licenza": "GPL-3.0-or-later",
-        "icona": "https://f-droid.org/repo//com.dsalmun.luxalarm/en-US/icon_95LwvxWHTvbvHckDmtoyiLbQJUvG8dyku6I9NWaTeTQ=.png",
+        "icona": "https://f-droid.org/repo//com.dsalmun.luxalarm/en-US/icon_u48EPGPIWidKDSPcEmgdWPEpWh6De6z7yUCUZWG-2sw=.png",
         "url_codice_sorgente": "https://github.com/salmundani/LuxAlarm",
         "ultimo_aggiornamento": null
     },
@@ -12100,7 +12124,7 @@
             "Sports & Health"
         ],
         "licenza": "GPL-3.0-only",
-        "icona": "https://f-droid.org/repo//icons/com.epione.app.16.png",
+        "icona": "https://f-droid.org/repo//icons/com.epione.app.17.png",
         "url_codice_sorgente": "https://codeberg.org/kapoue/Epione",
         "ultimo_aggiornamento": null
     },
@@ -13637,7 +13661,7 @@
     {
         "nome": "Frequent Habits",
         "id_pacchetto": "com.frequent.habits",
-        "riassunto": "A modern, privacy-focused & feature-packed open-source habit tracker for Android",
+        "riassunto": "A beautiful, private & feature-packed open-source habit tracker for Android.",
         "categorie": [
             "Habit Tracker"
         ],
@@ -14236,7 +14260,7 @@
     {
         "nome": "Leafpad",
         "id_pacchetto": "com.git.amarradi.leafpad",
-        "riassunto": "Ein einfaches Notizbuch",
+        "riassunto": "A simple, private notebook with text formatting",
         "categorie": [
             "Note",
             "Writing"
@@ -15550,12 +15574,12 @@
     {
         "nome": "MJ PDF",
         "id_pacchetto": "com.gitlab.mudlej.MjPdfReader",
-        "riassunto": "Un semplice visualizzatore di PDF",
+        "riassunto": "A simple PDF viewer",
         "categorie": [
             "Ebook Reader"
         ],
         "licenza": "GPL-3.0-only",
-        "icona": "https://f-droid.org/repo//com.gitlab.mudlej.MjPdfReader/en-US/icon_cCID2ggR3gL4Iomx5jjWTDwov_Rp7w5ktG3l6Dt83FM=.png",
+        "icona": "https://f-droid.org/repo//com.gitlab.mudlej.MjPdfReader/en-US/icon_xrlVyLPU9WIzd23XTSwS-SfSHhD9LnTxMQSxV-fMgfU=.png",
         "url_codice_sorgente": "https://gitlab.com/mudlej_android/mj_pdf_reader",
         "ultimo_aggiornamento": null
     },
@@ -18839,7 +18863,7 @@
     {
         "nome": "Pimi widget",
         "id_pacchetto": "com.kolakek.pimiwidget",
-        "riassunto": "Your day, at a glance - with built-in weather app",
+        "riassunto": "Your day, at a glance – weather, birthdays & more",
         "categorie": [
             "Weather"
         ],
@@ -23258,7 +23282,7 @@
     {
         "nome": "OpenSetList",
         "id_pacchetto": "com.opensetlist.app",
-        "riassunto": "Setlists, ChordPro chords and key transposition for musicians, offline.",
+        "riassunto": "Setlists, ChordPro chords, key transposition - offline, optional web search",
         "categorie": [
             "Music Practice Tool"
         ],
@@ -25308,7 +25332,7 @@
     {
         "nome": "ReteKey",
         "id_pacchetto": "com.retekey",
-        "riassunto": "Hangul keyboard with Esc, Tab, Ctrl and F-keys. 746 KB, one permission.",
+        "riassunto": "Hangul keyboard with Esc, Tab, Ctrl and F-keys. 749 KB, one permission.",
         "categorie": [
             "Keyboard & IME",
             "System"
@@ -25361,7 +25385,8 @@
         "id_pacchetto": "com.rinwave.sakuro",
         "riassunto": "Local video player with real-time, configurable upscaling",
         "categorie": [
-            "Local Media Player"
+            "Local Media Player",
+            "Online Media Player"
         ],
         "licenza": "GPL-3.0-only",
         "icona": "https://f-droid.org/repo//com.rinwave.sakuro/en-US/icon_SsgRvPKIewD1iCQC6jwROvyOUkvdHchFVWEYteVS9go=.png",
@@ -32280,6 +32305,20 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "TRIfAma",
+        "id_pacchetto": "com.zoffcc.applications.trifama",
+        "riassunto": "Modern open-source Tox client with encrypted chats, groups and calls.",
+        "categorie": [
+            "Internet",
+            "Messaging",
+            "Voice & Video Chat"
+        ],
+        "licenza": "GPL-3.0-only",
+        "icona": "https://f-droid.org/repo//com.zoffcc.applications.trifama/en-US/icon_D5_zuFfBnTi4iMHuxp2fb3TXu6U_RusoCtN4u8E7VZo=.png",
+        "url_codice_sorgente": "https://github.com/zoff99/trifa_ma",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "UnderEat",
         "id_pacchetto": "com.zoffcc.applications.undereat",
         "riassunto": "Restaurant Organiser",
@@ -33697,15 +33736,15 @@
         "ultimo_aggiornamento": null
     },
     {
-        "nome": "ccgt",
+        "nome": "CCGT",
         "id_pacchetto": "de.fff.ccgt",
-        "riassunto": "console chromatic guitar tuner.",
+        "riassunto": "Confident Chromatic Gradient Tuner:\nAd-free.\nMultiple designs.\nCustomizable.\nNoi",
         "categorie": [
             "Multimedia",
             "Music Practice Tool"
         ],
         "licenza": "GPL-3.0-only",
-        "icona": "https://f-droid.org/repo//de.fff.ccgt/de-DE/icon_ybl3ojGdQR6FJ-Lp9ntgRskyc2VngLkce_FgtFpm_S0=.png",
+        "icona": "https://f-droid.org/repo//de.fff.ccgt/de-DE/icon_UHfQxu9lYB191-QVHbAFYmRokHbYEeFXHUHq1WlctbA=.png",
         "url_codice_sorgente": "https://github.com/pterodactylus42/ccgt",
         "ultimo_aggiornamento": null
     },
@@ -38105,6 +38144,19 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "Pocket Foundry",
+        "id_pacchetto": "dev.pocketfoundry",
+        "riassunto": "Play your own copy of Factorio on Android, on the phone's GPU",
+        "categorie": [
+            "Emulator",
+            "Strategy Game"
+        ],
+        "licenza": "GPL-3.0-only",
+        "icona": "https://f-droid.org/repo//dev.pocketfoundry/en-US/icon_SAd0MgxVvNs-ADVTXI75lZEUNH62Pwfzb100SDo4phQ=.png",
+        "url_codice_sorgente": "https://github.com/JulioFerrero/pocket-foundry",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "App Lock",
         "id_pacchetto": "dev.pranav.applock",
         "riassunto": "Secure your sensitive apps with powerful biometric protection using AppLock!",
@@ -41895,7 +41947,7 @@
             "System"
         ],
         "licenza": "MIT",
-        "icona": "https://f-droid.org/repo//icons/info.dvkr.screenstream.45002.png",
+        "icona": "https://f-droid.org/repo//icons/info.dvkr.screenstream.45003.png",
         "url_codice_sorgente": "https://github.com/dkrivoruchko/ScreenStream",
         "ultimo_aggiornamento": null
     },
@@ -44857,7 +44909,7 @@
             "Launcher"
         ],
         "licenza": "GPL-3.0-only",
-        "icona": "https://via.placeholder.com/64",
+        "icona": "https://f-droid.org/repo//io.github.ouj4k2q5.minlauncher/en-US/icon_w-s-ECENhuuKY2nc1gak6t6hsWW0wSX6lwKDH2R_eo8=.png",
         "url_codice_sorgente": "https://github.com/ouj4k2q5/Minlauncher",
         "ultimo_aggiornamento": null
     },
@@ -46265,7 +46317,7 @@
             "Ambient Sound"
         ],
         "licenza": "MIT",
-        "icona": "https://f-droid.org/repo//icons/io.gitlab.the_phoenix_project0.whisper_noise.43.png",
+        "icona": "https://f-droid.org/repo//icons/io.gitlab.the_phoenix_project0.whisper_noise.53.png",
         "url_codice_sorgente": "https://gitlab.com/the-phoenix-project0/whisper-noise",
         "ultimo_aggiornamento": null
     },
@@ -47074,7 +47126,7 @@
         ],
         "licenza": "GPL-3.0-only",
         "icona": "https://f-droid.org/repo//it.danieleverducci.nextcloudmaps/en-US/icon_dNVUpc87yg5lpGyOBhxaABad2z6e37QP-ONYAWiE6t4=.png",
-        "url_codice_sorgente": "https://github.com/penguin86/nextcloud-maps-client",
+        "url_codice_sorgente": "https://git.ichibi.eu/penguin86/nextcloud-maps-client/",
         "ultimo_aggiornamento": null
     },
     {
@@ -47089,7 +47141,7 @@
         ],
         "licenza": "GPL-3.0-only",
         "icona": "https://f-droid.org/repo//it.danieleverducci.ojo/en-US/icon_CufegLmxeHmxoc3KfygHLQgQmJhMx-e2M0fyiYOhb6Y=.png",
-        "url_codice_sorgente": "https://github.com/penguin86/ojo",
+        "url_codice_sorgente": "https://git.ichibi.eu/penguin86/ojo/",
         "ultimo_aggiornamento": null
     },
     {
@@ -49886,6 +49938,19 @@
         ],
         "licenza": "AGPL-3.0-or-later",
         "icona": "https://f-droid.org/repo//net.moonbaseone.kinetic.kids/en-US/icon_S7z_Xc6Ygxsu-ufHFEAZkEaChiPqPgdPSIZQw_SdtqA=.png",
+        "url_codice_sorgente": "https://github.com/ingmarstruijs/Kinetic",
+        "ultimo_aggiornamento": null
+    },
+    {
+        "nome": "Kinetic Link",
+        "id_pacchetto": "net.moonbaseone.kinetic.link",
+        "riassunto": "Local-first encrypted family tasks and notes with optional WebDAV sync",
+        "categorie": [
+            "Note",
+            "Task"
+        ],
+        "licenza": "AGPL-3.0-or-later",
+        "icona": "https://f-droid.org/repo//net.moonbaseone.kinetic.link/en-US/icon_QynA782rAA1l2-iBllUwZ6taNJ-epvgY3PJWPylM2p4=.png",
         "url_codice_sorgente": "https://github.com/ingmarstruijs/Kinetic",
         "ultimo_aggiornamento": null
     },
@@ -63577,7 +63642,7 @@
     {
         "nome": "Trending AI: Tech News & Picks",
         "id_pacchetto": "whl.trending.ai",
-        "riassunto": "Daily AI picks from GitHub Trending, Hacker News & Product Hunt.",
+        "riassunto": "Daily AI picks of trending open-source repos, tech news & new products.",
         "categorie": [
             "News"
         ],
