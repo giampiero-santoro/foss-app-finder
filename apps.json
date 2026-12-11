@@ -780,7 +780,7 @@
     {
         "nome": "UntrackMe",
         "id_pacchetto": "app.fedilab.nitterizeme",
-        "riassunto": "Nessuna descrizione disponibile.",
+        "riassunto": "Trasforma i collegamenti di Youtube, Twitter e Instagram nel loro front-end alte",
         "categorie": [
             "Internet"
         ],
@@ -959,7 +959,7 @@
         "categorie": [
             "Messaging"
         ],
-        "licenza": "MIT",
+        "licenza": "AGPL-3.0-only",
         "icona": "https://f-droid.org/repo//app.justyo.android.floss/en-US/icon_VWu3B_80xFE2bybo6vjWeghj6SW-RY-GE9U7MuupuAc=.png",
         "url_codice_sorgente": "https://github.com/YoAgain/yo",
         "ultimo_aggiornamento": null
@@ -1102,6 +1102,18 @@
         "licenza": "GPL-3.0-only",
         "icona": "https://f-droid.org/repo//app.maskan.chat/ar/icon_qgRxwTVdSYj865c9yFSv0Sq797YMSF3KzzW2XRVDtQI=.png",
         "url_codice_sorgente": "https://github.com/humammalhas/maskan",
+        "ultimo_aggiornamento": null
+    },
+    {
+        "nome": "Matrix Rain Live Wallpaper",
+        "id_pacchetto": "app.matrixrain",
+        "riassunto": "Customizable Matrix code rain live wallpaper with 6 themes & true OLED black.",
+        "categorie": [
+            "Theming"
+        ],
+        "licenza": "MIT",
+        "icona": "https://f-droid.org/repo//app.matrixrain/en-US/icon_X5BL4p7y9vZxmNM0WPgrdYrh7IMrvgLjL3J4d3f2p_8=.png",
+        "url_codice_sorgente": "https://github.com/kush-chou/matrixrain",
         "ultimo_aggiornamento": null
     },
     {
@@ -1916,7 +1928,7 @@
             "Online Media Player"
         ],
         "licenza": "MIT",
-        "icona": "https://f-droid.org/repo//icons/app.tvviewer.player.1443.png",
+        "icona": "https://f-droid.org/repo//icons/app.tvviewer.player.1463.png",
         "url_codice_sorgente": "https://github.com/tv-viewer-app/tv_viewer",
         "ultimo_aggiornamento": null
     },
@@ -3608,14 +3620,14 @@
         "ultimo_aggiornamento": null
     },
     {
-        "nome": "SparkleDNS",
+        "nome": "Skysparkle DNS",
         "id_pacchetto": "cc.skysparkle.sparkledns",
         "riassunto": "Encrypt DNS requests without routing all your traffic through a VPN.",
         "categorie": [
             "DNS & Hosts"
         ],
         "licenza": "GPL-3.0-only",
-        "icona": "https://f-droid.org/repo//cc.skysparkle.sparkledns/en-US/icon_kYxK7JY9iD28aTr5QkN0iZDSYSTHFMIio0_x4xitVHg=.png",
+        "icona": "https://f-droid.org/repo//cc.skysparkle.sparkledns/en-US/icon_4T0A0a6l1lCc89A2td7c_oQSvQkB0OoUA3YPAv9UtzQ=.png",
         "url_codice_sorgente": "https://github.com/kalarina-bit/Sparkledns",
         "ultimo_aggiornamento": null
     },
@@ -4279,6 +4291,20 @@
         "licenza": "GPL-3.0-only",
         "icona": "https://f-droid.org/repo//cn.super12138.todo/en-US/icon_kLSCSdevJyX15PrpsITCmQJ0LCE7m8T1sYXrEpy6gCM=.png",
         "url_codice_sorgente": "https://github.com/Super12138/VerveDo",
+        "ultimo_aggiornamento": null
+    },
+    {
+        "nome": "Moodiary",
+        "id_pacchetto": "cn.yooss.moodiary",
+        "riassunto": "Open source mood diary",
+        "categorie": [
+            "Mental Health",
+            "Note",
+            "Writing"
+        ],
+        "licenza": "AGPL-3.0-only",
+        "icona": "https://f-droid.org/repo//cn.yooss.moodiary/en-US/icon_2Xn3yF5heCCbqaysjSMtvUUI8uWvKynjJ5pM7WXtYpI=.png",
+        "url_codice_sorgente": "https://github.com/ZhuJHua/moodiary",
         "ultimo_aggiornamento": null
     },
     {
@@ -5878,7 +5904,7 @@
             "Security"
         ],
         "licenza": "GPL-2.0-or-later",
-        "icona": "https://f-droid.org/repo//icons/com.android.keepass.225.png",
+        "icona": "https://f-droid.org/repo//icons/com.android.keepass.227.png",
         "url_codice_sorgente": "https://github.com/bpellin/keepassdroid",
         "ultimo_aggiornamento": null
     },
@@ -8144,6 +8170,18 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "Freedium",
+        "id_pacchetto": "com.bir.freedium",
+        "riassunto": "Read Medium stories free in a clean reader. No account, no ads.",
+        "categorie": [
+            "Reading"
+        ],
+        "licenza": "MIT",
+        "icona": "https://f-droid.org/repo//com.bir.freedium/en-US/icon_ahBAHrytwfjPT1cHi5ygcd7AiAKfOTEuWgGQMPU1aJg=.png",
+        "url_codice_sorgente": "https://github.com/birmehto/Freedium",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "Principia",
         "id_pacchetto": "com.bithack.principia",
         "riassunto": "Physics-based sandbox building game",
@@ -8520,7 +8558,7 @@
             "Multimedia"
         ],
         "licenza": "GPL-3.0-or-later",
-        "icona": "https://f-droid.org/repo//icons/com.bosun.app.48.png",
+        "icona": "https://f-droid.org/repo//icons/com.bosun.app.49.png",
         "url_codice_sorgente": "https://github.com/danmigdev/bosun-midi-captain",
         "ultimo_aggiornamento": null
     },
@@ -10399,7 +10437,7 @@
     {
         "nome": "Mobile Maia",
         "id_pacchetto": "com.dash1971.maia_chess",
-        "riassunto": "Offline Maia chess with saved analysis, PGN transfer and electronic-board play",
+        "riassunto": "Offline Maia-3 79M model chess with electronic-board play",
         "categorie": [
             "Board Game"
         ],
@@ -11302,7 +11340,7 @@
         ],
         "licenza": "AGPL-3.0-only",
         "icona": "https://f-droid.org/repo//com.dowardev.onespend/en-US/icon_gmRX7u0OrxMB2LRWJkiC_ykxA95tvhyGXraYDHwfz5E=.png",
-        "url_codice_sorgente": "https://gitlab.com/dowardev/onespend",
+        "url_codice_sorgente": "https://github.com/dowardev/onespend",
         "ultimo_aggiornamento": null
     },
     {
@@ -12175,7 +12213,7 @@
             "Sports & Health"
         ],
         "licenza": "GPL-3.0-only",
-        "icona": "https://f-droid.org/repo//icons/com.epione.app.17.png",
+        "icona": "https://f-droid.org/repo//icons/com.epione.app.18.png",
         "url_codice_sorgente": "https://codeberg.org/kapoue/Epione",
         "ultimo_aggiornamento": null
     },
@@ -13349,7 +13387,7 @@
     {
         "nome": "FontStylr",
         "id_pacchetto": "com.fontstylr",
-        "riassunto": "stylize your text with cool fonts - emo, goth, bolt, gl1tch3d",
+        "riassunto": "stylize your text with cool fonts - emo, goth, bold, gl1tch3d",
         "categorie": [
             "Text Editor"
         ],
@@ -13604,7 +13642,7 @@
             "Meditation"
         ],
         "licenza": "GPL-3.0-or-later",
-        "icona": "https://f-droid.org/repo//icons/com.francekim.empreintedelame.9.png",
+        "icona": "https://f-droid.org/repo//icons/com.francekim.empreintedelame.11.png",
         "url_codice_sorgente": "https://github.com/fkim532-a11y/EmpreinteDeLAme",
         "ultimo_aggiornamento": null
     },
@@ -15616,7 +15654,7 @@
             "Ebook Reader"
         ],
         "licenza": "GPL-3.0-only",
-        "icona": "https://f-droid.org/repo//com.gitlab.mudlej.MjPdfReader/en-US/icon_xrlVyLPU9WIzd23XTSwS-SfSHhD9LnTxMQSxV-fMgfU=.png",
+        "icona": "https://f-droid.org/repo//com.gitlab.mudlej.MjPdfReader/en-US/icon_VHtOuvwI8T-3rSuaVoP5C1QvTVhp0IJNHaqNiB-i45o=.png",
         "url_codice_sorgente": "https://gitlab.com/mudlej_android/mj_pdf_reader",
         "ultimo_aggiornamento": null
     },
@@ -16257,7 +16295,7 @@
         "ultimo_aggiornamento": null
     },
     {
-        "nome": "C2K — Couch to 5K & 10K",
+        "nome": "Starting Line — 5K & 10K Runs",
         "id_pacchetto": "com.hackerapps.c2k",
         "riassunto": "Offline beginner running coach for 5K and 10K, with hands-free voice cues.",
         "categorie": [
@@ -17497,6 +17535,18 @@
         "licenza": "GPL-3.0-only",
         "icona": "https://f-droid.org/repo//com.iyps/en-US/icon_J-OEnYhSaenugqGh4jkcCVEAYto9s43TC9UlWrxWrxk=.png",
         "url_codice_sorgente": "https://github.com/StellarSand/IYPS",
+        "ultimo_aggiornamento": null
+    },
+    {
+        "nome": "Open Keep",
+        "id_pacchetto": "com.jackbarkerapps.openkeep",
+        "riassunto": "Open source notes app with exporting, cloud sync, app lock, & encryption.",
+        "categorie": [
+            "Note"
+        ],
+        "licenza": "AGPL-3.0-only",
+        "icona": "https://f-droid.org/repo//com.jackbarkerapps.openkeep/en-US/icon_XcFf10LTiqz-vSvaiDGJ647u4C5Nf5B1_qvO5GK7twI=.png",
+        "url_codice_sorgente": "https://github.com/HotshotJacko1/Open-Keep",
         "ultimo_aggiornamento": null
     },
     {
@@ -19346,7 +19396,7 @@
     {
         "nome": "Leftovers",
         "id_pacchetto": "com.leftovers.app",
-        "riassunto": "Private expense tracker: log in two taps and see what is safe to spend today.",
+        "riassunto": "Know what's safe to spend today. A private, fast expense tracker with no ads.",
         "categorie": [
             "Finance Manager"
         ],
@@ -19428,6 +19478,18 @@
         "licenza": "AGPL-3.0-or-later",
         "icona": "https://f-droid.org/repo//com.lfjsoftworks.drift/en-US/icon_YsKGDoJ3O27BRgE4kD2pfHlaYQFpYErgV_V-Wcx5At8=.png",
         "url_codice_sorgente": "https://gitlab.com/lfj-softworks/drift",
+        "ultimo_aggiornamento": null
+    },
+    {
+        "nome": "WaveWall",
+        "id_pacchetto": "com.libbin.wavewall",
+        "riassunto": "Elegant and customizable dynamic sine wave live wallpaper.",
+        "categorie": [
+            "Wallpaper"
+        ],
+        "licenza": "Apache-2.0",
+        "icona": "https://f-droid.org/repo//icons/com.libbin.wavewall.1.png",
+        "url_codice_sorgente": "https://gitlab.com/arielrossolato/WaveWall",
         "ultimo_aggiornamento": null
     },
     {
@@ -20359,7 +20421,7 @@
     {
         "nome": "kMemo",
         "id_pacchetto": "com.marotoweb.kmemo",
-        "riassunto": "Offline-first block notes with kDrive or WebDAV sync",
+        "riassunto": "Offline-first block notes with images and kDrive or WebDAV sync",
         "categorie": [
             "Note"
         ],
@@ -20476,7 +20538,7 @@
             "Graphics"
         ],
         "licenza": "GPL-3.0-or-later",
-        "icona": "https://f-droid.org/repo//icons/com.materializr.app.57.png",
+        "icona": "https://f-droid.org/repo//icons/com.materializr.app.58.png",
         "url_codice_sorgente": "https://github.com/materializr-cad/materializr",
         "ultimo_aggiornamento": null
     },
@@ -23961,6 +24023,19 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "Phone Golf",
+        "id_pacchetto": "com.phonegolf.app",
+        "riassunto": "Use your phone less. Each day is a hole. Your unlocks are your score.",
+        "categorie": [
+            "Casual Game",
+            "Digital Wellbeing"
+        ],
+        "licenza": "MIT",
+        "icona": "https://f-droid.org/repo//com.phonegolf.app/en-US/icon_9F7X_85WOQmnQevr5y6eQ915ll932YM8856f0I6mBJw=.png",
+        "url_codice_sorgente": "https://github.com/ds17f/phone-golf",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "Bondwidth",
         "id_pacchetto": "com.phonepvr.friends",
         "riassunto": "Private, offline phone & contacts app that helps you keep up your bonds",
@@ -24021,8 +24096,8 @@
             "Card Game"
         ],
         "licenza": "MIT",
-        "icona": "https://f-droid.org/repo//icons/com.phyrexianarena.app.90201.png",
-        "url_codice_sorgente": "https://github.com/marco201091-glitch/21life",
+        "icona": "https://f-droid.org/repo//icons/com.phyrexianarena.app.90301.png",
+        "url_codice_sorgente": "https://github.com/blackistoostrong/21life",
         "ultimo_aggiornamento": null
     },
     {
@@ -24506,12 +24581,12 @@
     {
         "nome": "Read4SpeechExperiments",
         "id_pacchetto": "com.prhlt.aemus.Read4SpeechExperiments",
-        "riassunto": "Read for Automatic Speech Recognition Experiments",
+        "riassunto": "Record read speech samples for automatic speech recognition experiments",
         "categorie": [
             "Science & Education"
         ],
         "licenza": "GPL-3.0-only",
-        "icona": "https://f-droid.org/repo//icons/com.prhlt.aemus.Read4SpeechExperiments.20.png",
+        "icona": "https://f-droid.org/repo//icons/com.prhlt.aemus.Read4SpeechExperiments.21.png",
         "url_codice_sorgente": "https://gitlab.com/egranell/Read4SpeechExperiments",
         "ultimo_aggiornamento": null
     },
@@ -24877,14 +24952,14 @@
     {
         "nome": "Passky",
         "id_pacchetto": "com.rabbitcompany.passky",
-        "riassunto": "simple, modern and open source password manager",
+        "riassunto": "Simple, modern, open source and secure password manager",
         "categorie": [
             "Password & 2FA",
             "Security"
         ],
-        "licenza": "GPL-3.0-only",
-        "icona": "https://f-droid.org/repo//com.rabbitcompany.passky/en-US/icon_A7NFgwDPAjjCBI8EL832zLnEkh7sv0RyRQFF9I1FUBc=.png",
-        "url_codice_sorgente": "https://github.com/Rabbit-Company/Passky-Android",
+        "licenza": "EUPL-1.2",
+        "icona": "https://f-droid.org/repo//com.rabbitcompany.passky/en-US/icon_pwrtRZq06iKdZRQqqkDt-eAMADCFz-GjsZ8lqEJvk3Y=.png",
+        "url_codice_sorgente": "https://github.com/Rabbit-Company/Passky-Client",
         "ultimo_aggiornamento": null
     },
     {
@@ -25824,12 +25899,12 @@
     {
         "nome": "KyuubiMask - Privacy First",
         "id_pacchetto": "com.rtneg.kyuubimask",
-        "riassunto": "Privacy-focused notification masking for screen sharing and presentations",
+        "riassunto": "Notification masking that keeps messages private from everyday prying eyes",
         "categorie": [
             "Notification",
             "Security"
         ],
-        "licenza": "Apache-2.0",
+        "licenza": "MIT",
         "icona": "https://f-droid.org/repo//com.rtneg.kyuubimask/en-US/icon_awf4Ppi9a7VblKjcOzH8NiiRoe-wHvGn6n6GPxTpyb8=.png",
         "url_codice_sorgente": "https://github.com/soraiyu/KyuubiMask",
         "ultimo_aggiornamento": null
@@ -25868,6 +25943,18 @@
         "licenza": "GPL-3.0-only",
         "icona": "https://f-droid.org/repo//icons/com.ruizlenato.karabau.9.png",
         "url_codice_sorgente": "https://github.com/ruizlenato/Karabau",
+        "ultimo_aggiornamento": null
+    },
+    {
+        "nome": "Kitty Launcher",
+        "id_pacchetto": "com.rws.kittylauncher",
+        "riassunto": "A fast, private one-screen launcher",
+        "categorie": [
+            "Launcher"
+        ],
+        "licenza": "GPL-3.0-only",
+        "icona": "https://f-droid.org/repo//com.rws.kittylauncher/en-US/icon_1nuRA3vRo5gNLaHPNYeuGA2eswMlnR4Q-ax3g0sSBus=.png",
+        "url_codice_sorgente": "https://github.com/rwsmith1234/kitty-launcher",
         "ultimo_aggiornamento": null
     },
     {
@@ -27730,7 +27817,7 @@
     {
         "nome": "Sobuu",
         "id_pacchetto": "com.sobuumedia.sobuu",
-        "riassunto": "Track books reading and organise your readings",
+        "riassunto": "Open-source book tracker: reading statistics, shelves and progress",
         "categorie": [
             "Internet",
             "Reading"
@@ -28001,7 +28088,7 @@
             "Writing"
         ],
         "licenza": "AGPL-3.0-only",
-        "icona": "https://f-droid.org/repo//icons/com.standardnotes.3005242.png",
+        "icona": "https://f-droid.org/repo//icons/com.standardnotes.3005245.png",
         "url_codice_sorgente": "https://github.com/standardnotes/app",
         "ultimo_aggiornamento": null
     },
@@ -28337,7 +28424,7 @@
     {
         "nome": "Supernova Launcher",
         "id_pacchetto": "com.supernova.launcher",
-        "riassunto": "A deeply customizable, offline home screen with gestures, folders and a feed.",
+        "riassunto": "A deeply customizable home screen with gestures, folders, widgets and a feed.",
         "categorie": [
             "Launcher"
         ],
@@ -29629,6 +29716,18 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "Momentum",
+        "id_pacchetto": "com.tracker.momentum",
+        "riassunto": "Track progress on projects, not completion. Keep track of project ideas.",
+        "categorie": [
+            "Task"
+        ],
+        "licenza": "MIT",
+        "icona": "https://f-droid.org/repo//com.tracker.momentum/en-US/icon_OkBuBbVpwmTJJDEO94e1m9DUG8hqPYZ-Akp-PHb8TJ8=.png",
+        "url_codice_sorgente": "https://github.com/adarsh-kishore786/momentum",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "NFC Radio",
         "id_pacchetto": "com.trapplab.nfc_radio",
         "riassunto": "Simple NFC audio player to start playback with NFC tags",
@@ -29652,6 +29751,19 @@
         "licenza": "MIT",
         "icona": "https://f-droid.org/repo//com.trapplab.update_checker/de-DE/icon_ZQA3t9JgyU-IJ5eYWdZ9nMklL6Ej08r2ZiQlTdqKvr8=.jpeg",
         "url_codice_sorgente": "https://github.com/trapplab/update-checker",
+        "ultimo_aggiornamento": null
+    },
+    {
+        "nome": "Fractal Forge",
+        "id_pacchetto": "com.trebuchetdynamics.fractal.forge",
+        "riassunto": "1,000+ fractals: Mandelbrot, Julia, 3D. 4K wallpaper & GIF art, offline, no ads",
+        "categorie": [
+            "Graphics",
+            "Multimedia"
+        ],
+        "licenza": "Apache-2.0",
+        "icona": "https://f-droid.org/repo//icons/com.trebuchetdynamics.fractal.forge.1333.png",
+        "url_codice_sorgente": "https://github.com/TrebuchetDynamics/flutter-fractal-forge",
         "ultimo_aggiornamento": null
     },
     {
@@ -31340,7 +31452,7 @@
     {
         "nome": "Webmini",
         "id_pacchetto": "com.webmini.app",
-        "riassunto": "Gemini in a WebView, with a runtime WebView switcher for GMS-free devices",
+        "riassunto": "Privacy-focused Gemini WebView wrapper, built for GMS-free devices.",
         "categorie": [
             "AI Chat"
         ],
@@ -31782,7 +31894,7 @@
             "Multimedia"
         ],
         "licenza": "AGPL-3.0-only",
-        "icona": "https://f-droid.org/repo//com.xlollx.songport/en-US/icon_bt_z9Aq1zo6V1U-9uCTJb_hjRdSv0DZpVNqz1K-Pm7k=.png",
+        "icona": "https://f-droid.org/repo//com.xlollx.songport/en-US/icon_WIMljODGUV-LS-dUVeY8KJGDQHIkzmzlWLFXHf9p4kY=.png",
         "url_codice_sorgente": "https://github.com/xlollx/Trackhop",
         "ultimo_aggiornamento": null
     },
@@ -33095,6 +33207,19 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "Daylight: Private Mood Tracker",
+        "id_pacchetto": "de.behla.daylight",
+        "riassunto": "Log your mood in seconds. Offline, no account, no tracking. Open source.",
+        "categorie": [
+            "Mental Health",
+            "Writing"
+        ],
+        "licenza": "GPL-3.0-or-later",
+        "icona": "https://f-droid.org/repo//de.behla.daylight/de-DE/icon_gb0MlK1l0zA-3HWnGHDREouC0pPKp_Yo6I8vn1LeS2s=.png",
+        "url_codice_sorgente": "https://github.com/Jurgler95/daylight",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "Score sheets",
         "id_pacchetto": "de.beisteiners.spieleblock",
         "riassunto": "Result lists for many games",
@@ -33991,7 +34116,7 @@
             "Navigation"
         ],
         "licenza": "MIT",
-        "icona": "https://f-droid.org/repo//de.goork.mapflip/en-US/icon_Xj9wfoEvt5_t27KqZ6T05r5XAKOnI4KYNAnSY9JjNiQ=.png",
+        "icona": "https://f-droid.org/repo//de.goork.mapflip/ar/icon_LpDAfwjBkHckonJlCRBeQR6LQnXhAVPFf-KOe4YYwEE=.png",
         "url_codice_sorgente": "https://github.com/thefraggle/mapflip",
         "ultimo_aggiornamento": null
     },
@@ -36801,7 +36926,7 @@
     {
         "nome": "YAACC",
         "id_pacchetto": "de.yaacc",
-        "riassunto": "UPNP/DLNA client and server ",
+        "riassunto": "Media controller for UPnP/DLNA, Snapcast, Sendspin, FCast and more",
         "categorie": [
             "Cast"
         ],
@@ -37462,6 +37587,18 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "ForgeHeat",
+        "id_pacchetto": "dev.drewing.forgeheat",
+        "riassunto": "Forgejo contribution heatmap and recent commits as home screen widgets",
+        "categorie": [
+            "Development"
+        ],
+        "licenza": "GPL-3.0-or-later",
+        "icona": "https://f-droid.org/repo//dev.drewing.forgeheat/en-US/icon_fZAOVK2uugnrloKql08OS3_OzFSYDs9mU4LdPINLJBE=.png",
+        "url_codice_sorgente": "https://github.com/oliver-drewing/forgeheat",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "Heartwood",
         "id_pacchetto": "dev.easonhuang.heartwood",
         "riassunto": "A private, read-only Material You viewer for your Health Connect data.",
@@ -37806,7 +37943,7 @@
             "Security"
         ],
         "licenza": "Apache-2.0",
-        "icona": "https://f-droid.org/repo//dev.leonlatsch.photok/en-US/icon_z0ghH0i7JJPHFbfTCy9gsqT62-NlBB9yfPlAD1BK5cw=.png",
+        "icona": "https://f-droid.org/repo//dev.leonlatsch.photok/en-US/icon_PV9ZL0gjvdCVI3lqOKkBWi6G-RHCNTuBI333Fqn_RG8=.png",
         "url_codice_sorgente": "https://github.com/leonlatsch/Photok",
         "ultimo_aggiornamento": null
     },
@@ -43888,7 +44025,7 @@
             "Keyboard & IME"
         ],
         "licenza": "GPL-3.0-only",
-        "icona": "https://f-droid.org/repo//io.github.gplaider.keliboard/en-US/icon_j_MkeR0tDL1fQpHvaleo5YI8h0rNZvN41eXBRpjGZTA=.png",
+        "icona": "https://f-droid.org/repo//io.github.gplaider.keliboard/en-US/icon_uz_NxY8f4b1W0UOXG5NDalMAQQvaOYmDtLa-w3Zm-tI=.png",
         "url_codice_sorgente": "https://github.com/GPLaider/KeliBoard",
         "ultimo_aggiornamento": null
     },
@@ -44474,7 +44611,7 @@
     {
         "nome": "Futon",
         "id_pacchetto": "io.github.landwarderer.futon",
-        "riassunto": "Manga reader with online catalogues ( kotatsu fork )",
+        "riassunto": "Manga and light novel reader with online catalogs (Kotatsu fork)",
         "categorie": [
             "Ebook Reader",
             "Multimedia",
@@ -44874,7 +45011,7 @@
     {
         "nome": "Puzzle Press",
         "id_pacchetto": "io.github.munzzyy.puzzlepress",
-        "riassunto": "Seven daily word and logic puzzles. Offline, no ads, no account.",
+        "riassunto": "Eight daily word and logic puzzles. Offline, no ads, no account.",
         "categorie": [
             "Puzzle Game",
             "Word Game"
@@ -46022,6 +46159,19 @@
         "licenza": "GPL-3.0-or-later",
         "icona": "https://f-droid.org/repo//io.github.ulysseszh.sunproxy/en-US/icon_yh30df8_eLMOf14ve7OSOu5YO0EGv-yYdZBcXSs4dkA=.png",
         "url_codice_sorgente": "https://github.com/UlyssesZh/SunProxy",
+        "ultimo_aggiornamento": null
+    },
+    {
+        "nome": "MasterClock",
+        "id_pacchetto": "io.github.usernamealreadytakensht.masterclock.app.complete",
+        "riassunto": "A chess clock for chess, wargames, and tabletop games.",
+        "categorie": [
+            "Game Helper",
+            "Timer"
+        ],
+        "licenza": "MIT",
+        "icona": "https://f-droid.org/repo//io.github.usernamealreadytakensht.masterclock.app.complete/en-US/icon_ivlufCLZ0VF3aRd6v8o27hNpk6zWYjvgCvrwXxP8PZ4=.png",
+        "url_codice_sorgente": "https://github.com/UsernameAlreadyTakenSHT/MasterClock",
         "ultimo_aggiornamento": null
     },
     {
@@ -47620,7 +47770,7 @@
     {
         "nome": "NouTube",
         "id_pacchetto": "jp.nonbili.noutube",
-        "riassunto": "YouTube and YouTube Music in a single app. No ads, plays in the background.",
+        "riassunto": "YouTube e YouTube Music in un'unica app. Senza pubblicità, in background.",
         "categorie": [
             "Internet",
             "Multimedia",
@@ -50026,6 +50176,18 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "ViMusic",
+        "id_pacchetto": "net.m4j.ViMusic",
+        "riassunto": "Seamlessly stream music from YouTube Music",
+        "categorie": [
+            "Online Media Player"
+        ],
+        "licenza": "GPL-3.0-only",
+        "icona": "https://f-droid.org/repo//net.m4j.ViMusic/en-US/icon_ymX5Rc9eGDW7ajdnZg6DEN8vs852DAnEW_K5IYdUXYU=.png",
+        "url_codice_sorgente": "https://gitlab.com/4the-people-media-group/ViMusic",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "Roaming Guard",
         "id_pacchetto": "net.markuspetermann.roamingguard",
         "riassunto": "Protects you from accidental roaming on your mobile data connection",
@@ -51494,7 +51656,7 @@
             "Task"
         ],
         "licenza": "GPL-3.0-or-later",
-        "icona": "https://f-droid.org/repo//icons/nl.renzit.emborg.1002.png",
+        "icona": "https://f-droid.org/repo//icons/nl.renzit.emborg.1003.png",
         "url_codice_sorgente": "https://gitlab.com/JohnRenz/emborg",
         "ultimo_aggiornamento": null
     },
@@ -54717,7 +54879,7 @@
             "Security"
         ],
         "licenza": "Apache-2.0",
-        "icona": "https://f-droid.org/repo//org.fsociety.vernet/en-US/icon_eF5mKqitkO1y5nUpsOr13O3ekzwHHa6pqNDvuXRWiGo=.png",
+        "icona": "https://f-droid.org/repo//org.fsociety.vernet/ar/icon_eF5mKqitkO1y5nUpsOr13O3ekzwHHa6pqNDvuXRWiGo=.png",
         "url_codice_sorgente": "https://github.com/osociety/vernet",
         "ultimo_aggiornamento": null
     },
@@ -56179,7 +56341,7 @@
             "Sports & Health"
         ],
         "licenza": "GPL-3.0-or-later",
-        "icona": "https://f-droid.org/repo//icons/org.maegley.megrim.143.png",
+        "icona": "https://f-droid.org/repo//icons/org.maegley.megrim.153.png",
         "url_codice_sorgente": "https://github.com/smaegley/megrim",
         "ultimo_aggiornamento": null
     },
@@ -56836,7 +56998,7 @@
             "Science & Education"
         ],
         "licenza": "Apache-2.0",
-        "icona": "https://f-droid.org/repo//icons/org.olpc_france.sugarizer.18000.png",
+        "icona": "https://f-droid.org/repo//icons/org.olpc_france.sugarizer.20004.png",
         "url_codice_sorgente": "https://github.com/llaske/Sugarizer",
         "ultimo_aggiornamento": null
     },
@@ -59955,7 +60117,7 @@
             "Navigation"
         ],
         "licenza": "GPL-2.0-only",
-        "icona": "https://f-droid.org/repo//icons/org.xcsoar.74610000.png",
+        "icona": "https://f-droid.org/repo//icons/org.xcsoar.74700000.png",
         "url_codice_sorgente": "https://github.com/XCSoar/XCSoar",
         "ultimo_aggiornamento": null
     },
@@ -62113,7 +62275,7 @@
             "Social Network"
         ],
         "licenza": "AGPL-3.0-or-later",
-        "icona": "https://f-droid.org/repo//icons/site.warpnet.warpdroid.800990.png",
+        "icona": "https://f-droid.org/repo//icons/site.warpnet.warpdroid.801430.png",
         "url_codice_sorgente": "https://github.com/Warp-net/warpnet",
         "ultimo_aggiornamento": null
     },
