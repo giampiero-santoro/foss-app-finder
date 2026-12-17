@@ -626,7 +626,7 @@
         "id_pacchetto": "app.cliphistory",
         "riassunto": "Private clipboard history with an authorised Shizuku recorder",
         "categorie": [
-            "System"
+            "Clipboard"
         ],
         "licenza": "MIT",
         "icona": "https://f-droid.org/repo//app.cliphistory/en-US/icon_S9wuqoKohxM_foBmbrAMoopvwe8RfM2q_vn0A2leTZc=.png",
@@ -1109,7 +1109,7 @@
         "id_pacchetto": "app.matrixrain",
         "riassunto": "Customizable Matrix code rain live wallpaper with 6 themes & true OLED black.",
         "categorie": [
-            "Theming"
+            "Wallpaper"
         ],
         "licenza": "MIT",
         "icona": "https://f-droid.org/repo//app.matrixrain/en-US/icon_X5BL4p7y9vZxmNM0WPgrdYrh7IMrvgLjL3J4d3f2p_8=.png",
@@ -1688,7 +1688,7 @@
         "id_pacchetto": "app.snapfade",
         "riassunto": "Screenshots go to the clipboard, not the gallery, and expire on a timer",
         "categorie": [
-            "System"
+            "Clipboard"
         ],
         "licenza": "MIT",
         "icona": "https://f-droid.org/repo//app.snapfade/en-US/icon_i6kdNM02V-4RnmC9AKt5KEwIEYiloTCY_xpgc4CpIpo=.png",
@@ -2185,8 +2185,7 @@
         "id_pacchetto": "ara.memoryguardian",
         "riassunto": "Take Control of Your Clipboard",
         "categorie": [
-            "Security",
-            "System"
+            "Clipboard"
         ],
         "licenza": "GPL-3.0-only",
         "icona": "https://f-droid.org/repo//ara.memoryguardian/en-US/icon_S2yJXm-sxXszJIc5zGwGMaaH_Dh-GjLqM2t4u_jyByE=.png",
@@ -4214,6 +4213,7 @@
         "id_pacchetto": "clavirom.keyboard",
         "riassunto": "Customizable open-source keyboard with a flavour of Swiss-Romansh",
         "categorie": [
+            "Clipboard",
             "Keyboard & IME"
         ],
         "licenza": "GPL-3.0-only",
@@ -4407,7 +4407,7 @@
             "Religion"
         ],
         "licenza": "MIT",
-        "icona": "https://f-droid.org/repo//icons/co.epitre.aelf_lectures.90.png",
+        "icona": "https://f-droid.org/repo//icons/co.epitre.aelf_lectures.92.png",
         "url_codice_sorgente": "https://github.com/HackMyChurch/aelf-dailyreadings",
         "ultimo_aggiornamento": null
     },
@@ -5748,7 +5748,7 @@
         "id_pacchetto": "com.amnesica.clearclipboard",
         "riassunto": "Clear the clipboard with just one tap on the app icon",
         "categorie": [
-            "System"
+            "Clipboard"
         ],
         "licenza": "GPL-3.0-only",
         "icona": "https://f-droid.org/repo//com.amnesica.clearclipboard/en-US/icon_jzpy2qeCA8m4AJX6nX1SQqS5r4UUVmhEN-DXnICb4-E=.png",
@@ -8161,6 +8161,7 @@
         "id_pacchetto": "com.binaryunit.aodled",
         "riassunto": "A notification LED for phones without one, drawn on the always-on display",
         "categorie": [
+            "Notification",
             "System",
             "Theming"
         ],
@@ -9655,7 +9656,7 @@
         "id_pacchetto": "com.clipvault.app",
         "riassunto": "ClipBoard Manager with history, selection and management. Needs LSPosed / Root",
         "categorie": [
-            "System"
+            "Clipboard"
         ],
         "licenza": "CC0-1.0",
         "icona": "https://f-droid.org/repo//icons/com.clipvault.app.9.png",
@@ -12113,7 +12114,7 @@
         "id_pacchetto": "com.emilioaugust.copypus",
         "riassunto": "Clipboard manager that saves and organizes everything you copy",
         "categorie": [
-            "System"
+            "Clipboard"
         ],
         "licenza": "MIT",
         "icona": "https://f-droid.org/repo//icons/com.emilioaugust.copypus.9.png",
@@ -12879,7 +12880,7 @@
             "Timer"
         ],
         "licenza": "EUPL-1.2",
-        "icona": "https://f-droid.org/repo//com.exner.tools.meditationtimer/en-US/icon_fhqKaTWSlwNjvxJz-tKBTztzLiFIgffw5RXp-RpCSMM=.png",
+        "icona": "https://f-droid.org/repo//com.exner.tools.meditationtimer/en-US/icon_R1qGYIVUr31_POjUF_R8FOuJbHJ-Ms92w1zZQk4phV8=.png",
         "url_codice_sorgente": "https://codeberg.org/jexner/MeditationTimerAndroid",
         "ultimo_aggiornamento": null
     },
@@ -13015,7 +13016,7 @@
         "ultimo_aggiornamento": null
     },
     {
-        "nome": "Garage: Car Maintenance & Fuel Log",
+        "nome": "Vectura Garage: Car Maintenance & Fuel Log",
         "id_pacchetto": "com.fearmikey.garage",
         "riassunto": "Track car maintenance, fuel, EV charging & costs – offline, private, no ads",
         "categorie": [
@@ -13023,8 +13024,8 @@
             "System"
         ],
         "licenza": "MIT",
-        "icona": "https://f-droid.org/repo//com.fearmikey.garage/en-US/icon_cSn4KeYR317ySWUXFLX4CNdzAAjbvAXcUqsp8BoPYr8=.png",
-        "url_codice_sorgente": "https://github.com/fearmikey/Garage",
+        "icona": "https://f-droid.org/repo//com.fearmikey.garage/en-US/icon_HrLVwqN1VV2CiOpdHcDYSbYai0067Fk5-4e1xeuAx1U=.png",
+        "url_codice_sorgente": "https://github.com/fearmikey/Vectura-Garage",
         "ultimo_aggiornamento": null
     },
     {
@@ -14423,6 +14424,19 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "Pancake counter",
+        "id_pacchetto": "com.git.amarradi.palatschinkencounter",
+        "riassunto": "Count your pancakes, bake them from a family recipe, count down to special days",
+        "categorie": [
+            "Recipe Manager",
+            "Timer"
+        ],
+        "licenza": "Apache-2.0",
+        "icona": "https://f-droid.org/repo//com.git.amarradi.palatschinkencounter/de-DE/icon_oBXohVzTxcU2o1fKTi7Q5A_hlI0iLkrZAsrDpcygA4U=.png",
+        "url_codice_sorgente": "https://github.com/amarradi/palatschinkencounter",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "Crystalpad",
         "id_pacchetto": "com.git.itdolan31.crystalpad",
         "riassunto": "A simple notepad, no tracking or ads, just your notes",
@@ -14985,7 +14999,7 @@
             "VPN & Proxy"
         ],
         "licenza": "GPL-3.0-only",
-        "icona": "https://f-droid.org/repo//icons/com.github.metacubex.clash.meta.211036.png",
+        "icona": "https://f-droid.org/repo//icons/com.github.metacubex.clash.meta.211037.png",
         "url_codice_sorgente": "https://github.com/MetaCubeX/ClashMetaForAndroid",
         "ultimo_aggiornamento": null
     },
@@ -16320,12 +16334,12 @@
     {
         "nome": "Conduit",
         "id_pacchetto": "com.gwitko.conduit",
-        "riassunto": "SSH, Mosh, SFTP & local Linux terminal",
+        "riassunto": "Run AI coding agents from your phone over SSH & Mosh, with tmux and SFTP",
         "categorie": [
             "Remote Access"
         ],
         "licenza": "Apache-2.0",
-        "icona": "https://f-droid.org/repo//icons/com.gwitko.conduit.453.png",
+        "icona": "https://f-droid.org/repo//icons/com.gwitko.conduit.463.png",
         "url_codice_sorgente": "https://github.com/gwitko/Conduit",
         "ultimo_aggiornamento": null
     },
@@ -16764,7 +16778,7 @@
     {
         "nome": "SnapKey Map",
         "id_pacchetto": "com.heykay.snapkeymap",
-        "riassunto": "Map the Oppo Find X9 Snap Key to apps and actions",
+        "riassunto": "Remap the OPPO Snap Key or OnePlus Plus Key to apps and actions",
         "categorie": [
             "System"
         ],
@@ -18714,6 +18728,7 @@
         "id_pacchetto": "com.kazumaproject.markdownhelperkeyboard.lite.fdroid",
         "riassunto": "Private offline Japanese keyboard with user dictionary and snippets",
         "categorie": [
+            "Clipboard",
             "Keyboard & IME"
         ],
         "licenza": "MIT",
@@ -19408,6 +19423,7 @@
         "id_pacchetto": "com.leanbitlab.leantype",
         "riassunto": "Private open-source keyboard with gesture typing, clipboard, voice and OCR",
         "categorie": [
+            "Clipboard",
             "Keyboard & IME"
         ],
         "licenza": "GPL-3.0-only",
@@ -19589,7 +19605,7 @@
             "Wallpaper"
         ],
         "licenza": "Apache-2.0",
-        "icona": "https://f-droid.org/repo//icons/com.libbin.wavewall.1.png",
+        "icona": "https://f-droid.org/repo//com.libbin.wavewall/en-US/icon_Hw5PICFme3tCgLJD-BHJ50o7VPUBuCUHHCxz7k5PzLY=.png",
         "url_codice_sorgente": "https://gitlab.com/arielrossolato/WaveWall",
         "ultimo_aggiornamento": null
     },
@@ -21138,7 +21154,7 @@
             "Online Media Player"
         ],
         "licenza": "GPL-3.0-only",
-        "icona": "https://f-droid.org/repo//icons/com.mhdni.euphony.100063.png",
+        "icona": "https://f-droid.org/repo//icons/com.mhdni.euphony.100083.png",
         "url_codice_sorgente": "https://github.com/MohammedNihadv/Euphony",
         "ultimo_aggiornamento": null
     },
@@ -22426,7 +22442,7 @@
             "Remote Controller"
         ],
         "licenza": "GPL-3.0-or-later",
-        "icona": "https://f-droid.org/repo//icons/com.nicolasbrailo.vlcfreemote.15.png",
+        "icona": "https://f-droid.org/repo//icons/com.nicolasbrailo.vlcfreemote.16.png",
         "url_codice_sorgente": "https://github.com/nicolasbrailo/VlcFreemote",
         "ultimo_aggiornamento": null
     },
@@ -24242,12 +24258,12 @@
     {
         "nome": "21Life",
         "id_pacchetto": "com.phyrexianarena.app",
-        "riassunto": "Commander life counter, playgroup stats, deck history, and live match tools",
+        "riassunto": "Commander life tracker, decks and playgroup stats, with offline game recovery",
         "categorie": [
             "Card Game"
         ],
         "licenza": "MIT",
-        "icona": "https://f-droid.org/repo//icons/com.phyrexianarena.app.90301.png",
+        "icona": "https://f-droid.org/repo//com.phyrexianarena.app/en-US/icon_gBoCl1ltpRULdss15-cSZin7DHq5mnwZr3c7dSezbW0=.png",
         "url_codice_sorgente": "https://github.com/blackistoostrong/21life",
         "ultimo_aggiornamento": null
     },
@@ -24344,6 +24360,7 @@
         "id_pacchetto": "com.piotv.keytab",
         "riassunto": "Keyboard (IME) with tabbed file manager, offline word prediction and TAB key.",
         "categorie": [
+            "Clipboard",
             "Keyboard & IME"
         ],
         "licenza": "MIT",
@@ -25830,6 +25847,19 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "OmniMorse",
+        "id_pacchetto": "com.rogeriodocarmo.morse",
+        "riassunto": "Encode. Decode. Learn. Morse by sound, light, screen or vibration.",
+        "categorie": [
+            "Science & Education",
+            "Translation & Dictionary"
+        ],
+        "licenza": "MIT",
+        "icona": "https://f-droid.org/repo//com.rogeriodocarmo.morse/en-US/icon_R44cr3PwTknx3616oh5pHISmWz5dhsVeISFaruK6HIc=.png",
+        "url_codice_sorgente": "https://github.com/RogerioDoCarmo/morse_app",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "HyperRogue",
         "id_pacchetto": "com.roguetemple.hyperroid",
         "riassunto": "Top-down rogue-like adventure",
@@ -25992,7 +26022,7 @@
             "Time Tracker"
         ],
         "licenza": "Apache-2.0",
-        "icona": "https://f-droid.org/repo//icons/com.rowtine.app.17.png",
+        "icona": "https://f-droid.org/repo//icons/com.rowtine.app.18.png",
         "url_codice_sorgente": "https://github.com/alxia0/rowtine",
         "ultimo_aggiornamento": null
     },
@@ -26025,6 +26055,7 @@
         "id_pacchetto": "com.rr.numio.ezhuthola",
         "riassunto": "Type Malayalam in Manglish. No ads, no tracking, no internet.",
         "categorie": [
+            "Clipboard",
             "Keyboard & IME"
         ],
         "licenza": "GPL-3.0-only",
@@ -26067,7 +26098,7 @@
             "App Manager"
         ],
         "licenza": "MIT",
-        "icona": "https://f-droid.org/repo//com.rtneg.foxappmemo/en-US/icon_ILWKoAOvOsbdmyj_-tj-cn2jxYk1H93MrH8hR79K4wc=.png",
+        "icona": "https://f-droid.org/repo//com.rtneg.foxappmemo/en-US/icon_TFLdEYJ2Q1Z3ji-SrRN7mImSOMz92wE3f3iyHGeaEe4=.png",
         "url_codice_sorgente": "https://github.com/soraiyu/foxappmemo",
         "ultimo_aggiornamento": null
     },
@@ -26616,7 +26647,7 @@
             "Phone & SMS"
         ],
         "licenza": "GPL-3.0-or-later",
-        "icona": "https://f-droid.org/repo//com.seca.contacts/en-US/icon_o9MX39TOhTyRhDi-4t-_wCr6OQE73GcZTsvpGLlJdr0=.png",
+        "icona": "https://f-droid.org/repo//com.seca.contacts/en-US/icon_IOhAsJU-tZy4xrRtCCUdgVFyx4aGd_aA8OrXDHayNtU=.png",
         "url_codice_sorgente": "https://github.com/arditore/Seca",
         "ultimo_aggiornamento": null
     },
@@ -26640,7 +26671,7 @@
             "Phone & SMS"
         ],
         "licenza": "GPL-3.0-or-later",
-        "icona": "https://f-droid.org/repo//com.seca.phone/en-US/icon_Bb5ZRBAhaDivRmyNW77T2bcBaM5MjETx6UUP6CJwdNM=.png",
+        "icona": "https://f-droid.org/repo//com.seca.phone/en-US/icon_JkMiUYrQKh7VfKcNvMUPyjJK2jGJJrTMU3FZxCbIzTA=.png",
         "url_codice_sorgente": "https://github.com/arditore/Seca",
         "ultimo_aggiornamento": null
     },
@@ -26676,7 +26707,7 @@
             "Security"
         ],
         "licenza": "MIT",
-        "icona": "https://f-droid.org/repo//com.securescreen.app/en-US/icon_uqdcYM7VYVfKJUHKDrTX7ottQzfbxWQYx-73WYlkdZk=.png",
+        "icona": "https://f-droid.org/repo//com.securescreen.app/en-US/icon_BrbPqWNpdSwCEEjQRBuDzadnt_dmzp6UnsGUqSuCunE=.png",
         "url_codice_sorgente": "https://github.com/adikul1023/SecureScreen",
         "ultimo_aggiornamento": null
     },
@@ -26946,7 +26977,7 @@
             "Writing"
         ],
         "licenza": "Apache-2.0",
-        "icona": "https://f-droid.org/repo//icons/com.shifenmiao.app.159.png",
+        "icona": "https://f-droid.org/repo//icons/com.shifenmiao.app.161.png",
         "url_codice_sorgente": "https://github.com/wangzhishou/OneBox",
         "ultimo_aggiornamento": null
     },
@@ -27487,6 +27518,19 @@
         "licenza": "GPL-3.0-only",
         "icona": "https://f-droid.org/repo//com.sidhant.queens/en-US/icon_YR31byh1Qe3h22ESJHgL0_HcpSpqRAVgEa8JtQtAAPI=.png",
         "url_codice_sorgente": "https://github.com/sidhant947/queens",
+        "ultimo_aggiornamento": null
+    },
+    {
+        "nome": "Runny: Pixel Endless Runner",
+        "id_pacchetto": "com.sidhant.runny",
+        "riassunto": "Dash, double-jump & slam rogue bots in a fast, ad-free endless runner!",
+        "categorie": [
+            "Action Game",
+            "Casual Game"
+        ],
+        "licenza": "GPL-3.0-only",
+        "icona": "https://f-droid.org/repo//com.sidhant.runny/en-US/icon_NkrdHyFlXAa2UTXLACtdGXerdjJYBI5x6l-Y-z0BYfc=.png",
+        "url_codice_sorgente": "https://github.com/sidhant947/Runny",
         "ultimo_aggiornamento": null
     },
     {
@@ -29111,7 +29155,7 @@
         "id_pacchetto": "com.tengu.sharetoclipboard",
         "riassunto": "A way to copy to clipboard straight from the share menu!",
         "categorie": [
-            "System"
+            "Clipboard"
         ],
         "licenza": "GPL-3.0-only",
         "icona": "https://f-droid.org/repo//com.tengu.sharetoclipboard/en-US/icon_9Mczb_s6TpB4vMHhJuF0SvlVGDIdJAQuQZWORJ3NldA=.png",
@@ -29976,7 +30020,7 @@
             "Multimedia"
         ],
         "licenza": "Apache-2.0",
-        "icona": "https://f-droid.org/repo//icons/com.trebuchetdynamics.fractal.forge.1333.png",
+        "icona": "https://f-droid.org/repo//icons/com.trebuchetdynamics.fractal.forge.1353.png",
         "url_codice_sorgente": "https://github.com/TrebuchetDynamics/flutter-fractal-forge",
         "ultimo_aggiornamento": null
     },
@@ -30023,7 +30067,7 @@
         "id_pacchetto": "com.trianguloy.clipboardeditor",
         "riassunto": "View, edit or delete the phone clipboard's text with a simple and fast editor.",
         "categorie": [
-            "System"
+            "Clipboard"
         ],
         "licenza": "CC-BY-4.0",
         "icona": "https://f-droid.org/repo//com.trianguloy.clipboardeditor/en-US/icon_R0AZ_SGUrax0yy1JfcA99N90RKVZEu112YgzOccmq2Y=.png",
@@ -30365,12 +30409,26 @@
         "id_pacchetto": "com.tyraen.voicekeyboard",
         "riassunto": "Speech-to-text keyboard that uses your own Whisper API key",
         "categorie": [
+            "Clipboard",
             "Keyboard & IME",
             "Speech Recognizer"
         ],
         "licenza": "MIT",
         "icona": "https://f-droid.org/repo//com.tyraen.voicekeyboard/en-US/icon_US-A0yrliPIcEGxG5Tb8J7dRLZPuAUQaUShTwGG9xAw=.png",
         "url_codice_sorgente": "https://github.com/rustemar/voice-keyboard",
+        "ultimo_aggiornamento": null
+    },
+    {
+        "nome": "ThystTV",
+        "id_pacchetto": "com.tzii.thysttv",
+        "riassunto": "Polished third-party Twitch client: floating chat, gestures, local stats",
+        "categorie": [
+            "Internet",
+            "Multimedia"
+        ],
+        "licenza": "AGPL-3.0-only",
+        "icona": "https://f-droid.org/repo//com.tzii.thysttv/en-US/icon_JCdFokmQ5AJ67TJ53MkoNI6FkgAb7uQpL94nIRtFk3U=.png",
+        "url_codice_sorgente": "https://github.com/tzii/ThystTV",
         "ultimo_aggiornamento": null
     },
     {
@@ -30544,6 +30602,7 @@
         "id_pacchetto": "com.urik.keyboard",
         "riassunto": "Tastiera Android incentrata sulla privacy",
         "categorie": [
+            "Clipboard",
             "Keyboard & IME"
         ],
         "licenza": "GPL-3.0-only",
@@ -31594,6 +31653,7 @@
         "id_pacchetto": "com.wasimaster.wmkeyboard",
         "riassunto": "A private, offline keyboard: 955 languages, smart typing, themes, and tools.",
         "categorie": [
+            "Clipboard",
             "Keyboard & IME"
         ],
         "licenza": "MIT",
@@ -37293,6 +37353,18 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "Armbat",
+        "id_pacchetto": "dev.armbat",
+        "riassunto": "Run 32-bit ARM apps on 64-bit only Android",
+        "categorie": [
+            "Emulator"
+        ],
+        "licenza": "Apache-2.0",
+        "icona": "https://f-droid.org/repo//dev.armbat/en-US/icon_f23GOfZvlQvzSSKEjs0STKJ0z0cVHD3HDlbGgkq7i6c=.png",
+        "url_codice_sorgente": "https://github.com/dima-xd/armbat",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "Bluke",
         "id_pacchetto": "dev.arnv.bluke",
         "riassunto": "Use your phone as a Bluetooth keyboard, gamepad, trackpad, and media remote",
@@ -38106,7 +38178,7 @@
             "Phone & SMS"
         ],
         "licenza": "GPL-3.0-or-later",
-        "icona": "https://f-droid.org/repo//dev.kicker.hometiles/de-DE/icon_xqWOKy1GyFgtdRYFFJfcq6HqTJWT4SazlZ-HOm8cYIw=.png",
+        "icona": "https://f-droid.org/repo//dev.kicker.hometiles/cs-CZ/icon_xqWOKy1GyFgtdRYFFJfcq6HqTJWT4SazlZ-HOm8cYIw=.png",
         "url_codice_sorgente": "https://github.com/timkicker/hometiles",
         "ultimo_aggiornamento": null
     },
@@ -38195,7 +38267,7 @@
             "Security"
         ],
         "licenza": "Apache-2.0",
-        "icona": "https://f-droid.org/repo//dev.leonlatsch.photok/en-US/icon_PV9ZL0gjvdCVI3lqOKkBWi6G-RHCNTuBI333Fqn_RG8=.png",
+        "icona": "https://f-droid.org/repo//dev.leonlatsch.photok/en-US/icon_HKN9TeolAQNoH0BhluJbe07cDxzeZgis1pgux2aUmws=.png",
         "url_codice_sorgente": "https://github.com/leonlatsch/Photok",
         "ultimo_aggiornamento": null
     },
@@ -38660,8 +38732,8 @@
         "id_pacchetto": "dev.patrickgold.florisboard",
         "riassunto": "An open-source keyboard which respects your privacy. Currently in beta.",
         "categorie": [
-            "Keyboard & IME",
-            "System"
+            "Clipboard",
+            "Keyboard & IME"
         ],
         "licenza": "Apache-2.0",
         "icona": "https://f-droid.org/repo//dev.patrickgold.florisboard/en-US/icon_Pm4rt1RVPK0LVaw7-3cASjre8509b2pI7jeLZDzspxw=.png",
@@ -39050,7 +39122,7 @@
             "Security"
         ],
         "licenza": "GPL-3.0-only",
-        "icona": "https://f-droid.org/repo//icons/dev.ukanth.ufirewall.20261004.png",
+        "icona": "https://f-droid.org/repo//icons/dev.ukanth.ufirewall.20261123.png",
         "url_codice_sorgente": "https://github.com/ukanth/afwall",
         "ultimo_aggiornamento": null
     },
@@ -39067,11 +39139,12 @@
         "ultimo_aggiornamento": null
     },
     {
-        "nome": "Vulcan",
+        "nome": "Vulcan Launcher",
         "id_pacchetto": "dev.vulcanlauncher",
-        "riassunto": "Fast 0.7 MB Android launcher — no ads, no trackers, no internet access.",
+        "riassunto": "Fast 0.7 MB Android launcher — custom icons, widgets, 0 ads, 0 internet.",
         "categorie": [
-            "Launcher"
+            "Launcher",
+            "Theming"
         ],
         "licenza": "MIT",
         "icona": "https://f-droid.org/repo//dev.vulcanlauncher/en-US/icon_6t4yy6cVpuGNO0uHdF9Ok3mHZhT8xOCaVrMZLjQ4PeM=.png",
@@ -41982,8 +42055,8 @@
         "id_pacchetto": "helium314.keyboard",
         "riassunto": "Customizable open-source keyboard",
         "categorie": [
-            "Keyboard & IME",
-            "System"
+            "Clipboard",
+            "Keyboard & IME"
         ],
         "licenza": "GPL-3.0-only",
         "icona": "https://f-droid.org/repo//helium314.keyboard/en-US/icon_-nkf9NO4Zp7Y0YX1AOcQdZMf32R_bPt8AZC2Ycn2v1I=.png",
@@ -43788,6 +43861,18 @@
         "ultimo_aggiornamento": null
     },
     {
+        "nome": "TG Spyglass",
+        "id_pacchetto": "io.github.denis201git.tgspyglass",
+        "riassunto": "Unofficial reader for public Telegram channels with local history",
+        "categorie": [
+            "Internet"
+        ],
+        "licenza": "GPL-3.0-only",
+        "icona": "https://f-droid.org/repo//io.github.denis201git.tgspyglass/en-US/icon_XOp4224NwwhVEt8oZYmCTcc8LnspYxouq9tCnZ0Cv6Y=.png",
+        "url_codice_sorgente": "https://github.com/Denis201-Git/TGSpyglass",
+        "ultimo_aggiornamento": null
+    },
+    {
         "nome": "EnigmaDroid",
         "id_pacchetto": "io.github.deprec8.enigmadroid",
         "riassunto": "The smartest Enigma2 companion for Android.",
@@ -43841,7 +43926,7 @@
         "id_pacchetto": "io.github.deweyreed.clipboardcleaner",
         "riassunto": "Controlla e pulisci i tuoi appunti",
         "categorie": [
-            "System"
+            "Clipboard"
         ],
         "licenza": "MIT",
         "icona": "https://f-droid.org/repo//io.github.deweyreed.clipboardcleaner/en-US/icon_HbhLzoVdDUTBFbExFNd1hjaVxovZWWGKo3g9sIbvOD0=.png",
@@ -44322,8 +44407,9 @@
     {
         "nome": "KeliBoard",
         "id_pacchetto": "io.github.gplaider.keliboard",
-        "riassunto": "Customizable open-source keyboard",
+        "riassunto": "Offline, customizable open-source Android keyboard",
         "categorie": [
+            "Clipboard",
             "Keyboard & IME"
         ],
         "licenza": "GPL-3.0-only",
@@ -44584,8 +44670,8 @@
         "id_pacchetto": "io.github.jcastell7.modernt9",
         "riassunto": "Predictive T9 keyboard with no network access and no telemetry",
         "categorie": [
-            "Keyboard & IME",
-            "Writing"
+            "Clipboard",
+            "Keyboard & IME"
         ],
         "licenza": "GPL-3.0-or-later",
         "icona": "https://f-droid.org/repo//io.github.jcastell7.modernt9/en-US/icon_irol6r1NbAP3XaG4Ng0lsU5FtSJK2wqSja-WBQOa4Lo=.png",
@@ -44886,7 +44972,7 @@
     {
         "nome": "Arkitekturo – Viollet-le-Duc",
         "id_pacchetto": "io.github.kotchwane.arkitekturo",
-        "riassunto": "Medieval architecture with Viollet-le-Duc: his words and drawings, offline",
+        "riassunto": "Understand medieval architecture and explore churches with Viollet-le-Duc",
         "categorie": [
             "Reading",
             "Science & Education"
@@ -46107,10 +46193,11 @@
         "id_pacchetto": "io.github.soichi11208.zinna",
         "riassunto": "Offline Japanese keyboard with mozc conversion, flick and qwerty",
         "categorie": [
+            "Clipboard",
             "Keyboard & IME"
         ],
         "licenza": "Apache-2.0",
-        "icona": "https://f-droid.org/repo//icons/io.github.soichi11208.zinna.12.png",
+        "icona": "https://f-droid.org/repo//icons/io.github.soichi11208.zinna.13.png",
         "url_codice_sorgente": "https://github.com/soichi11208/Zinna-IME",
         "ultimo_aggiornamento": null
     },
@@ -46414,9 +46501,9 @@
         "ultimo_aggiornamento": null
     },
     {
-        "nome": "Folio: Doc Maker",
+        "nome": "Folio: Doc Scanner & Photo PDF",
         "id_pacchetto": "io.github.ukpratik.folio",
-        "riassunto": "Scan & turn photos into clean PDFs. Fits size limits. Offline, no ads.",
+        "riassunto": "Scan or turn photos into PDFs under 100 KB, 1 MB or any limit. Fully offline.",
         "categorie": [
             "Graphics",
             "OCR"
@@ -48921,7 +49008,7 @@
         "id_pacchetto": "me.lucky.clipeus",
         "riassunto": "Clipboard cleaner",
         "categorie": [
-            "System"
+            "Clipboard"
         ],
         "licenza": "GPL-3.0-only",
         "icona": "https://f-droid.org/repo//me.lucky.clipeus/en-US/icon_b1XIkQx7gLd-alvur3AMcBUKtoRznxFxgcynMAbwIEs=.png",
@@ -49230,6 +49317,7 @@
         "id_pacchetto": "me.trion.whispertype",
         "riassunto": "Offline Android keyboard with QWERTY typing and on-device speech dictation",
         "categorie": [
+            "Clipboard",
             "Keyboard & IME",
             "Speech Recognizer"
         ],
@@ -49570,8 +49658,8 @@
         "id_pacchetto": "nabu.iris.keyboard",
         "riassunto": "Advanced FOSS keyboard with AI Copilot, translation, and key sound synthesis",
         "categorie": [
-            "System",
-            "Writing"
+            "Clipboard",
+            "Keyboard & IME"
         ],
         "licenza": "Apache-2.0",
         "icona": "https://f-droid.org/repo//nabu.iris.keyboard/en-US/icon_edKv4zRmSxcTEPFw4c1KjYFVN1CD91KbzDArnIHxm7A=.png",
@@ -51730,14 +51818,14 @@
     {
         "nome": "App Blocker: Curbox Detox",
         "id_pacchetto": "neth.iecal.curbox",
-        "riassunto": "App blocker and screen time tracker. Block apps, websites, reels and shorts.",
+        "riassunto": "Block apps, websites, reels and shorts. Screen time tracker and focus mode",
         "categorie": [
             "Digital Wellbeing",
             "System",
             "Time Tracker"
         ],
         "licenza": "GPL-3.0-or-later",
-        "icona": "https://f-droid.org/repo//neth.iecal.curbox/en-US/icon_HNL_TVrNlbgFHoas29BEnjLq0BxZ1vgdraN-DTxSqTE=.png",
+        "icona": "https://f-droid.org/repo//neth.iecal.curbox/en-US/icon_tRbVhTxfG5lsJQSBrJsGZF1a_1yotZT4XnphtXU5Khc=.png",
         "url_codice_sorgente": "https://github.com/nethical6/curbox",
         "ultimo_aggiornamento": null
     },
@@ -54674,7 +54762,7 @@
         "id_pacchetto": "org.fcitx.fcitx5.android.plugin.clipboard_filter",
         "riassunto": "Apply ClearURLs on clipboard",
         "categorie": [
-            "System"
+            "Clipboard"
         ],
         "licenza": "LGPL-2.1-only",
         "icona": "https://f-droid.org/repo//org.fcitx.fcitx5.android.plugin.clipboard_filter/en-US/icon_wgDdMRXHQgtauesn6cpZKdYO4ihL8l2skLozLd4zCyU=.png",
@@ -55740,7 +55828,7 @@
             "Science & Education"
         ],
         "licenza": "GPL-3.0-only",
-        "icona": "https://f-droid.org/repo//icons/org.hwyl.sexytopo.105.png",
+        "icona": "https://f-droid.org/repo//icons/org.hwyl.sexytopo.106.png",
         "url_codice_sorgente": "https://github.com/richsmith/sexytopo",
         "ultimo_aggiornamento": null
     },
@@ -56668,7 +56756,7 @@
             "Sports & Health"
         ],
         "licenza": "GPL-3.0-or-later",
-        "icona": "https://f-droid.org/repo//icons/org.maegley.megrim.153.png",
+        "icona": "https://f-droid.org/repo//icons/org.maegley.megrim.163.png",
         "url_codice_sorgente": "https://github.com/smaegley/megrim",
         "ultimo_aggiornamento": null
     },
@@ -57890,7 +57978,7 @@
         "id_pacchetto": "org.projectmaxs.module.clipboard",
         "riassunto": "Un modulo per MAXS",
         "categorie": [
-            "System"
+            "Clipboard"
         ],
         "licenza": "GPL-3.0-or-later",
         "icona": "https://via.placeholder.com/64",
@@ -59413,7 +59501,7 @@
     {
         "nome": "WGControl",
         "id_pacchetto": "org.supersane.wgcontrol",
-        "riassunto": "Automated WireGuard tunnel control via home Wi-Fi and Bluetooth.",
+        "riassunto": "Automated WireGuard/AmneziaWG tunnel control via Wi-Fi and Bluetooth.",
         "categorie": [
             "Security",
             "System"
@@ -61122,6 +61210,18 @@
         ],
         "licenza": "Apache-2.0",
         "icona": "https://f-droid.org/repo//player.efis.pfd.ink/en-US/icon_PN3IvvmTJYf8n6xuQfVnYVxgd1CKLrKDtaYMH40_p2M=.png",
+        "url_codice_sorgente": "https://gitlab.com/ninelima/kwikEFIS",
+        "ultimo_aggiornamento": null
+    },
+    {
+        "nome": "Kwik EFIS (Universal)",
+        "id_pacchetto": "player.efis.pfd.uni",
+        "riassunto": "Aviation Glass Cockpit / EFIS with ADS-B for Legacy devices",
+        "categorie": [
+            "Navigation"
+        ],
+        "licenza": "Apache-2.0",
+        "icona": "https://f-droid.org/repo//player.efis.pfd.uni/en-US/icon_YRt1e6th7iec5WFXiEs-pKprDQM-nyEOvgpLiCSUzD8=.png",
         "url_codice_sorgente": "https://gitlab.com/ninelima/kwikEFIS",
         "ultimo_aggiornamento": null
     },
@@ -63688,6 +63788,7 @@
         "id_pacchetto": "tribixbite.cleverkeys",
         "riassunto": "Open-source gesture keyboard with Termux support",
         "categorie": [
+            "Clipboard",
             "Keyboard & IME"
         ],
         "licenza": "GPL-3.0-only",
